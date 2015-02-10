@@ -8,4 +8,4 @@ This wiki serves as the only official documentation for RealURL 2.x. Note that d
 1. [Contributing](https://github.com/dmitryd/typo3-realurl/wiki/Contributing)
 1. History
 
-EXT:realurl 2.x and documentation is © 2015 Dmitry Dulepov. It is licensed with GPL v3.
+EXT:realurl 2.x and documentation is © 2015 Dmitry Dulepov. It is licensed under GPL v3.
