@@ -1,0 +1,11 @@
+This wiki serves as the only official documentation for RealURL 2.x. Note that documentation for version 1.x is contained in EXT:realurl/doc/manual.sxw ([download](https://github.com/dmitryd/typo3-realurl/blob/realurl_1x/doc/manual.sxw?raw=true)).
+
+1. [What does it do?](https://github.com/dmitryd/typo3-realurl/wiki/What-does-it-do%3F)
+1. Installing and enabling the extension
+1. Automatic and default configurations
+1. Manual configuration
+1. Troubleshooting
+1. Contributing
+1. History
+
+EXT:realurl 2.x and documentation is © 2015 Dmitry Dulepov. It is licensed with GPL v3.
