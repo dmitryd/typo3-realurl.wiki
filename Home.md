@@ -5,7 +5,7 @@ This wiki serves as the only official documentation for RealURL 2.x. Note that d
 1. Automatic and default configurations
 1. Manual configuration
 1. [Troubleshooting](https://github.com/dmitryd/typo3-realurl/wiki/Troubleshooting)
-1. Contributing
+1. [Contributing](https://github.com/dmitryd/typo3-realurl/wiki/Contributing)
 1. History
 
 EXT:realurl 2.x and documentation is © 2015 Dmitry Dulepov. It is licensed with GPL v3.
