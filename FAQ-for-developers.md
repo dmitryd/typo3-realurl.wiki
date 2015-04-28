@@ -11,4 +11,4 @@ From the cache requirements it is clear that using a single cache key it is not 
 
 ### I still want to use my own cache implementation. How can I do that?
 
-You can implement an inteface named \DmitryDulepov\Realurl\Cache\CacheInterface in your own class and configure cache in the RealURL configuration.
+You can implement an interface named \DmitryDulepov\Realurl\Cache\CacheInterface in your own class and configure cache in the RealURL configuration.
