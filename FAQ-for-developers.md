@@ -12,3 +12,13 @@ From the cache requirements it is clear that using a single cache key it is not 
 ### I still want to use my own cache implementation. How can I do that?
 
 You can implement an interface named \DmitryDulepov\Realurl\Cache\CacheInterface in your own class and configure cache in the RealURL configuration.
+
+## Miscellaneous
+
+### What happened to Forge?
+
+RealURL is now developed at GitHub because GitHub is faster and allows better collaboration. Forge project is no longer active.
+
+### I reported a bug at Forge. Will you look at it?
+
+No. Forge issues were for RealURL 1.x. That version is no longer maintained or supported. Use version 2.x and [submit issues to GitHub project](https://github.com/dmitryd/typo3-realurl/issues).
