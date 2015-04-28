@@ -5,6 +5,7 @@ This wiki serves as the only official documentation for RealURL 2.x. Note that d
 1. Automatic and default configurations
 1. Manual configuration
 1. [Troubleshooting](https://github.com/dmitryd/typo3-realurl/wiki/Troubleshooting)
+1. [FAQ for developers](https://github.com/dmitryd/typo3-realurl/wiki/FAQ-for-developers)
 1. [Contributing](https://github.com/dmitryd/typo3-realurl/wiki/Contributing)
 1. History
 
