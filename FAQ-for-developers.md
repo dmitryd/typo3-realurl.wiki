@@ -1,6 +1,6 @@
-# Cache
+## Cache
 
-## Why don't you use caching framework?
+### Why don't you use caching framework?
 
 Caching framework is a great TYPO3 feature but it does not fully meet requirements for the RealURL cache. RealURL uses the following types of caches:
 * URL cache. Unlike version 1.x, version 2.x uses a single cache for encoding and decoding. When encoding, it needs to fetch a cache entry using original URL as a key. When decoding, it needs to fetch a cache entry using speaking URL.
@@ -9,6 +9,6 @@ Caching framework is a great TYPO3 feature but it does not fully meet requiremen
 
 From the cache requirements it is clear that using a single cache key it is not possible to meet those requirements. Theoretically it is possible by using tags but that would make extra overhead: currently there is a single optimized query for each cache operation while with caching framework it will take several database operations. When using non-database caches, certain systems (like memcached) do not guarantee that tags and data will both present. Thus cache can be corrupted.
 
-## I still want to use my own cache implementation. How can I do that?
+### I still want to use my own cache implementation. How can I do that?
 
 You can implement an inteface named \DmitryDulepov\Realurl\Cache\CacheInterface in your own class and configure cache in the RealURL configuration.
