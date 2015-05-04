@@ -5,7 +5,7 @@ Contribution to this extension is welcome and accepted in the following forms:
 1. [Bug reporting](Bug reporting)
 1. [Pull requests](Pull requests)
 
-**Important:** since current RealURL is a work in progress, it is better to contact the author before you start working on a pull request to coordinate what you want to implement. Otherwise it is possible that several people will spend time and energy on the same thing.
+**Important:** since current RealURL is a work in progress, it is better to contact the author before you start working on a pull request to coordinate what you want to implement. Otherwise it is possible that several people will spend time and energy on the same thing. As a result, some implementations may be thrown away because one another will be accepted.
 
 ## Bug reporting
 
