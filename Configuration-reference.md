@@ -2,6 +2,13 @@
 
 This page serves as a reference-only. If you do not know how to configure RealURL, visit a "Manual configuration" page to see how to configure the extension.
 
+**Table of contents**
+  * [Configuration reference](#configuration-reference)
+    * [init section](#init-section)
+      * [appendMissingSlash](#appendmissingslash)
+      * [emptyUrlReturnValue](#emptyurlreturnvalue)
+      * [reapplyAbsRefPrefix](#reapplyabsrefprefix)
+
 ## init section
 
 The **init** section contains options that define generic behaviour of RealURL.
@@ -31,4 +38,3 @@ type: boolean
 default: false
 If config.absRefPrefix is set in TypoScript setup, RealURL will strip this prefix before making the final URL. Use this option to reapply the prefix. By default it is not set, so prefix will be lost by default.
 If you use linking across domains, do not put full domain name in config.absRefPrefix. Use only “/” as prefix.
-
