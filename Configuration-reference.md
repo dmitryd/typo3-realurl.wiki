@@ -329,7 +329,7 @@ array(
 ),
 ```
 
-This will create URLs with `/fr/` and `/it/` when `$_GET['L']` is `1` or `2` but will not crate anything for `0`. This is useful for having shorter URLs for the default language, for example.
+This will create URLs with `/fr/` and `/it/` when `$_GET['L']` is `1` or `2` but will not create anything for `0`. This is useful for having shorter URLs for the default language, for example.
 
 **null**
 
