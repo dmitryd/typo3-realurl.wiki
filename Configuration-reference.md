@@ -1,5 +1,3 @@
-# Configuration reference
-
 This page serves as a reference-only. If you do not know how to configure RealURL, visit a "Manual configuration" page to see how to configure the extension.
 
 For the _DOMAINS configuration, see a separate document.

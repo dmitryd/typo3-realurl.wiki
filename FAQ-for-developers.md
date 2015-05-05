@@ -1,3 +1,11 @@
+* [Cache](#cache)
+  * [Why don't you use caching framework?](#why-dont-you-use-caching-framework)
+  * [I still want to use my own cache implementation. How can I do that?](#i-still-want-to-use-my-own-cache-implementation-how-can-i-do-that)
+* [Miscellaneous](#miscellaneous)
+  * [What happened to Forge?](#what-happened-to-forge)
+  * [I reported a bug at Forge. Will you look at it?](#i-reported-a-bug-at-forge-will-you-look-at-it)
+  * [I do not like your answers. They are rude.](#i-do-not-like-your-answers-they-are-rude)
+
 ## Cache
 
 ### Why don't you use caching framework?

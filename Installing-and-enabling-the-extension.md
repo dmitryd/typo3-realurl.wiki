@@ -1,4 +1,7 @@
-# Installing and enabling the extension
+* [Requirements](#requirements)
+* [Installing the extension](#installing-the-extension)
+* [Updating to newer versions](#updating-to-newer-versions)
+* [Enabling the extension](#enabling-the-extension)
 
 ## Requirements
 

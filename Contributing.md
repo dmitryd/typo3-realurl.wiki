@@ -1,5 +1,3 @@
-# Contributing
-
 Contribution to this extension is welcome and accepted in the following forms:
 
 1. [Bug reporting](Bug reporting)
