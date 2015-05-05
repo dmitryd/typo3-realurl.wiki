@@ -34,14 +34,14 @@ The **cache** section controls the behavior of RealURL related to the cache.
 
 ### banUrlsRegExp
 type: string  
-default: /tx_solr|tx_indexed_search|(?:^|\?|&)q=/  
+default: `/tx_solr|tx_indexed_search|(?:^|\?|&)q=/`  
 This option defines a regular expressions for URLs that should not be cached. Typically those are URLs with unpredictable, free form search strings, like ones from EXT:solr or EXT:indexed_search. The default expression bans URLs from those search engines from polluting the cache.
 
 Note that there is no check for validity of the expression. If the expression is invalid, the cache will behave unpredictably.
 
 ### disable
 type: boolean  
-default: false  
+default: `false`  
 Disabled RealURL cache. This should never be set to `true` in production because of performance reasons.
 
 
@@ -51,7 +51,7 @@ The **init** section contains options that define generic behaviour of RealURL.
 
 ### appendMissingSlash
 type: boolean/string  
-default: ifNotFile,redirect[301]  
+default: `ifNotFile,redirect[301]`  
 If set, the a trailing slash will be added internally to the path if it was not set by the user. For instance someone writes "http://the.site.url/contact" with no slash in the end. "contact" will be interpreted as the filename by RealURL – and the user wanted it to be the directory. So this option fixes that problem. Note that usually such redirection is handled by the Apache web server, so just setting this to `true` does not make much sense.
 
 Keywords are separated by comma. There must be no spaces between keywords. The order of keywords in this directive is not significant.
@@ -71,7 +71,7 @@ If you set this value to a string, that will be the URL returned if the URL is o
 
 ### reapplyAbsRefPrefix
 type: boolean  
-default: false  
+default: `false`  
 If config.absRefPrefix is set in TypoScript setup, RealURL will strip this prefix before making the final URL. Use this option to reapply the prefix. By default it is not set, so prefix will be lost by default.
 If you use linking across domains, do not put full domain name in config.absRefPrefix. Use only “/” as prefix.
 
@@ -81,7 +81,7 @@ The **fileName** section defines how RealURL treats the last segment of the URL.
 
 ### acceptHTMLsuffix
 type: boolean/string  
-default: true  
+default: `true`  
 If set to boolean, defines whether RealURL will treat URLs ending to / or .html identically. It can also be set to a string to limit the suffix to a certain value. The value must include a dot (example: `.html`)
 
 ### defaultToHTMLsuffixOnPrev
@@ -365,6 +365,7 @@ The following options can be set:
 * `enable404forInvalidAlias` will produce a 404 page in case if the alias cannot be resolved
 
 Example:
+
 ```php
 array(
 	'GETvar' => 'tx_news_pi1[news]',
