@@ -8,6 +8,13 @@ This page serves as a reference-only. If you do not know how to configure RealUR
       * [appendMissingSlash](#appendmissingslash)
       * [emptyUrlReturnValue](#emptyurlreturnvalue)
       * [reapplyAbsRefPrefix](#reapplyabsrefprefix)
+    * [cache section](#cache-section)
+      * [banUrlsRegExp](#banurlsregexp)
+      * [disable](#disable)
+    * [fileName section](#filename-section)
+      * [acceptHTMLsuffix](#accepthtmlsuffix)
+      * [defaultToHTMLsuffixOnPrev](#defaulttohtmlsuffixonprev)
+      * [fileName/index/keyValues](#filenameindexkeyvalues)
 
 ## init section
 
