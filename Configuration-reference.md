@@ -4,19 +4,36 @@ This page serves as a reference-only. If you do not know how to configure RealUR
 
 **Table of contents**
   * [Configuration reference](#configuration-reference)
+    * [cache section](#cache-section)
+      * [banUrlsRegExp](#banurlsregexp)
+      * [disable](#disable)
     * [init section](#init-section)
       * [appendMissingSlash](#appendmissingslash)
       * [emptyUrlReturnValue](#emptyurlreturnvalue)
       * [reapplyAbsRefPrefix](#reapplyabsrefprefix)
-    * [cache section](#cache-section)
-      * [banUrlsRegExp](#banurlsregexp)
-      * [disable](#disable)
     * [fileName section](#filename-section)
       * [acceptHTMLsuffix](#accepthtmlsuffix)
       * [defaultToHTMLsuffixOnPrev](#defaulttohtmlsuffixonprev)
       * [fileName/index/keyValues](#filenameindexkeyvalues)
     * [pagePath section](#pagepath-section)
       * [rootpage_id](#rootpage_id)
+
+## cache section
+
+The **cache** section controls the behavior of RealURL related to the cache.
+
+### banUrlsRegExp
+type: string  
+default: /tx_solr|tx_indexed_search|(?:^|\?|&)q=/  
+This option defines a regular expressions for URLs that should not be cached. Typically those are URLs with unpredictable, free form search strings, like ones from EXT:solr or EXT:indexed_search. The default expression bans URLs from those search engines from polluting the cache.
+
+Note that there is no check for validity of the expression. If the expression is invalid, the cache will behave unpredictably.
+
+### disable
+type: boolean  
+default: false  
+Disabled RealURL cache. This should never be set to `true` in production because of performance reasons.
+
 
 ## init section
 
@@ -47,22 +64,6 @@ type: boolean
 default: false  
 If config.absRefPrefix is set in TypoScript setup, RealURL will strip this prefix before making the final URL. Use this option to reapply the prefix. By default it is not set, so prefix will be lost by default.
 If you use linking across domains, do not put full domain name in config.absRefPrefix. Use only “/” as prefix.
-
-## cache section
-
-The **cache** section controls the behavior of RealURL related to the cache.
-
-### banUrlsRegExp
-type: string  
-default: /tx_solr|tx_indexed_search|(?:^|\?|&)q=/  
-This option defines a regular expressions for URLs that should not be cached. Typically those are URLs with unpredictable, free form search strings, like ones from EXT:solr or EXT:indexed_search. The default expression bans URLs from those search engines from polluting the cache.
-
-Note that there is no check for validity of the expression. If the expression is invalid, the cache will behave unpredictably.
-
-### disable
-type: boolean  
-default: false  
-Disabled RealURL cache. This should never be set to `true` in production because of performance reasons.
 
 ## fileName section
 
