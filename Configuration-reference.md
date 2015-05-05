@@ -59,3 +59,34 @@ Disabled RealURL cache. This should never be set to `true` in production because
 
 The **fileName** section defines how RealURL treats the last segment of the URL. It is possible to make the URL look like /path/to/news/item/ or /path/to/news/item.html or have something like rss.xml in the end and to decode it to a certain page type.
 
+### acceptHTMLsuffix
+type: boolean/string  
+default: true  
+If set to boolean, defines whether RealURL will treat URLs ending to / or .html identically. It can also be set to a string to limit the suffix to a certain value. The value must include a dot (example: `.html`)
+
+### defaultToHTMLsuffixOnPrev
+type: boolean/string
+default: false  
+Identical to [#acceptHTMLsuffix](acceptHTMLsuffix) for decoding (and overrides it) but also used for encoding of URLs. Same format as `acceptHTMLsuffix`.
+
+### fileName/index/keyValues
+type: array  
+default: empty
+Allows to encode/decode request variables to a file name. For example:
+````php
+'fileName' => array (
+	'index' => array(
+		'print.html' => array(
+			'keyValues' => array(
+				'type' => 98
+			)
+		),
+		'rss.xml' => array(
+			'keyValues' => array(
+				'type' => 76
+			)
+		)
+	)
+)
+````
+This configuration will convert 'type' GET parameter to either `print.html` or `rss.xml` depending on the value of the parameter. Decoding will set the value of `$_GET` accordingly.
