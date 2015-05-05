@@ -2,6 +2,8 @@
 
 This page serves as a reference-only. If you do not know how to configure RealURL, visit a "Manual configuration" page to see how to configure the extension.
 
+For the _DOMAINS configuration, see a separate document.
+
 **Table of contents**
   * [Configuration reference](#configuration-reference)
     * [cache section](#cache-section)
@@ -339,10 +341,10 @@ userFunc allows to transform the variable though the custom PHP code.
 
 The function receives an array with the following parameters:  
 * `decodeAlias` – `false` for encoding and `true` for decoding
-* `pObj` – a reference to the `UrlDecoder` class
+* `pObj` – a reference to the calling class
 * `value` – current variable value
-* pathParts – a reference to the array with segments. The function must remove processed segments for decoding and append them for encoding.
-* setup - a configuration for the current variable.
+* `pathParts` – a reference to the array with segments. The function must remove processed segments for decoding and append them for encoding.
+* `setup` - a configuration for the current variable.
 
 The returned value **must** be either numeric or string.
 
