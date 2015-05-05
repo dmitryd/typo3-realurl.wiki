@@ -296,14 +296,14 @@ array(
 `valueMap` maps segment value to the raw value. For example:
 
 ```php
-	array(
-		'GETvar' => 'L',
-		'valueMap' => array(
-			'de' => 0,
-			'fr' => 1,
-			'it' => 2,
-		),
+array(
+	'GETvar' => 'L',
+	'valueMap' => array(
+		'de' => 0,
+		'fr' => 1,
+		'it' => 2,
 	),
+),
 ```
 
 In this example, `$_GET['L']` will be transformed to either `de`, or `fr`, or `it` during the decoding depending on the value of `$_GET['L']`. During the decoding, the segment will be converted back to the request variable.
@@ -317,14 +317,14 @@ If `valueMap` did not trigger, `noMatch` will attempt to trigger. `noMatch` tran
 This state will just stop resolution of variable. This is useful if you want to have the segment only in certain cases. For example:
 
 ```php
-	array(
-		'GETvar' => 'L',
-		'valueMap' => array(
-			'fr' => 1,
-			'it' => 2,
-		),
-		'noMatch' => 'bypass',
+array(
+	'GETvar' => 'L',
+	'valueMap' => array(
+		'fr' => 1,
+		'it' => 2,
 	),
+	'noMatch' => 'bypass',
+),
 ```
 
 This will create URLs with `/fr/` and `/it/` when `$_GET['L']` is `1` or `2` but will not crate anything for `0`. This is useful for having shorter URLs for the default language, for example.
