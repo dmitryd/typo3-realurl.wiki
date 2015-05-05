@@ -15,6 +15,8 @@ This page serves as a reference-only. If you do not know how to configure RealUR
       * [acceptHTMLsuffix](#accepthtmlsuffix)
       * [defaultToHTMLsuffixOnPrev](#defaulttohtmlsuffixonprev)
       * [fileName/index/keyValues](#filenameindexkeyvalues)
+    * [pagePath section](#pagepath-section)
+      * [rootpage_id](#rootpage_id)
 
 ## init section
 
@@ -97,3 +99,12 @@ Allows to encode/decode request variables to a file name. For example:
 )
 ````
 This configuration will convert 'type' GET parameter to either `print.html` or `rss.xml` depending on the value of the parameter. Decoding will set the value of `$_GET` accordingly.
+
+## pagePath
+
+This section defines parameters that help RealURL to determine correct root page of the site.
+
+### rootpage_id
+type: integer  
+default: empty  
+This option is strongly recommended to be set in all cases. While RealURL is often able to discover root page id correctly from domain records, it is better to set this value manually in the configuration.
