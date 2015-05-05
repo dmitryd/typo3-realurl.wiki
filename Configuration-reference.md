@@ -15,8 +15,18 @@ This page serves as a reference-only. If you do not know how to configure RealUR
       * [acceptHTMLsuffix](#accepthtmlsuffix)
       * [defaultToHTMLsuffixOnPrev](#defaulttohtmlsuffixonprev)
       * [fileName/index/keyValues](#filenameindexkeyvalues)
-    * [pagePath section](#pagepath-section)
+    * [pagePath](#pagepath)
       * [rootpage_id](#rootpage_id)
+    * [preVars](#prevars)
+    * [fixedPostVars](#fixedpostvars)
+    * [postVarSets](#postvarsets)
+    * [Request Variable Definition](#request-variable-definition)
+      * [GETvar](#getvar)
+      * [valueMap](#valuemap)
+      * [noMatch](#nomatch)
+      * [userFunc](#userfunc)
+      * [lookUpTable](#lookuptable)
+      * [valueDefault](#valuedefault)
 
 ## cache section
 
@@ -83,7 +93,7 @@ Identical to [#acceptHTMLsuffix](acceptHTMLsuffix) for decoding (and overrides i
 type: array  
 default: empty
 Allows to encode/decode request variables to a file name. For example:
-````php
+```php
 'fileName' => array (
 	'index' => array(
 		'print.html' => array(
@@ -98,7 +108,7 @@ Allows to encode/decode request variables to a file name. For example:
 		)
 	)
 )
-````
+```
 This configuration will convert 'type' GET parameter to either `print.html` or `rss.xml` depending on the value of the parameter. Decoding will set the value of `$_GET` accordingly.
 
 ## pagePath
@@ -109,3 +119,269 @@ This section defines parameters that help RealURL to determine correct root page
 type: integer  
 default: empty  
 This option is strongly recommended to be set in all cases. While RealURL is often able to discover root page id correctly from domain records, it is better to set this value manually in the configuration.
+
+## preVars
+
+This section defines the configuration of preVars. It is an array of [variable definitions](#request-variable-definition).
+
+**Note:** `preVars` apply to all pages and cannot be set per page. Typically `preVars` should be limited to simple variables like `L` or `no_cache`.
+
+Example:
+```php
+'preVars' => array(
+	array(
+		'GETvar' => 'L',
+		'valueMap' => array(
+			'de' => 0,
+			'fr' => 1,
+			'it' => 2,
+		),
+		'noMatch' => 'bypass',
+	),
+	array(
+		'GETvar' => 'no_cache',
+		'valueMap' => array(
+			'nc' => 1,
+		),
+		'noMatch' => 'bypass',
+	),
+),
+```
+
+## fixedPostVars
+
+Fixed postVars are defined for specific pages. Usually they are not defined for all pages of the site. 'Fixed' means that they **must** be set. Typical examples are detail ("single view") pages for extensions like news or addresses, where you always need to show only the detail view and do not want an extra prefix in the URL like for [postVarSets](#postvarsets).
+
+This section is an array. Keys are either page ids or aliases. Values are either strings or arrays. If it is a string, it is assumed to be an alias that points either to another alias or to an array with [variable definitions](#request-variable-definition). There is a limit to 10 nesting of aliases.
+
+Aliases are useful if you want to reuse the configuration for more than one page.
+
+Example:
+```php
+'fixedPostVars' => array(
+	'newsDetail' => array(
+		array(
+			'GETvar' => 'tx_news_pi1[news]',
+			'lookUpTable' => array(
+				'table' => 'tx_news_domain_model_news',
+				'id_field' => 'uid',
+				'alias_field' => 'title',
+				'useUniqueCache' => 1,
+				'useUniqueCache_conf' => array(
+					'strtolower' => 1,
+					'spaceCharacter' => '-',
+			),
+		),
+	),
+	10 => 'newsDetail',
+	384 => 'newsDetail',
+),
+```
+Note that you could also have `10` set to the variable definition and `384 => 10` as an alias.
+
+**You should not use fixedPostVars for all pages!**
+
+## postVarSets
+
+This section describes postVarsSets – the most frequently used part of RealURL.
+
+postVarsSets define a group of variables with the common prefix. One such group is a postVarSet. For example, you could combine all variables for news detail view like this:
+
+```php
+'postVarSets' => array(
+	'_DEFAULT' => array(
+		'news' => array(
+			array(
+				'GETvar' => 'tx_news_pi1[controller]',
+				'valueMap' => array(
+					'news' => 'News',
+				)
+			),
+			array(
+				'GETvar' => 'tx_news_pi1[action]',
+			),
+			array(
+				'GETvar' => 'tx_news_pi1[news]',
+				'lookUpTable' => array(
+					'table' => 'tx_news_domain_model_news',
+					'id_field' => 'uid',
+					'alias_field' => 'title',
+					'useUniqueCache' => 1,
+					'useUniqueCache_conf' => array(
+						'strtolower' => 1,
+						'spaceCharacter' => '-',
+					),
+				),
+			),
+		),
+	),
+),
+```
+`news` is a postVarSet prefix. The URL produced by this configuration will look like `/..../news/news/detail/my-news-item-title/`. Here the first `news` segment is a postVarSet prefix, the second comes from the `'GETvar' => 'tx_news_pi1[controller]'` and so on.
+
+Notice the `_DEFAULT` keyword at the second line of the example above. It tells RealURL that postVarSets under it can be used for any page. If you want to limit postVarSets to specific pages, use exact page ids. For example:
+
+```php
+'postVarSets' => array(
+	'_DEFAULT' => array(
+		'news' => array(
+			array(
+				'GETvar' => 'tx_news_pi1[controller]',
+				'valueMap' => array(
+					'news' => 'News',
+				)
+			),
+			array(
+				'GETvar' => 'tx_news_pi1[action]',
+			),
+			array(
+				'GETvar' => 'tx_news_pi1[news]',
+				'lookUpTable' => array(
+					'table' => 'tx_news_domain_model_news',
+					'id_field' => 'uid',
+					'alias_field' => 'title',
+					'useUniqueCache' => 1,
+					'useUniqueCache_conf' => array(
+						'strtolower' => 1,
+						'spaceCharacter' => '-',
+					),
+				),
+			),
+		),
+	),
+	35 => array(
+		'news' => array(
+			array(
+				'GETvar' => 'tx_anothernews_plugin[newsId]',
+				'lookUpTable' => array(
+					'table' => 'tx_anothernews_domain_model_news',
+					'id_field' => 'uid',
+					'alias_field' => 'title',
+					'useUniqueCache' => 1,
+					'useUniqueCache_conf' => array(
+						'strtolower' => 1,
+						'spaceCharacter' => '-',
+					),
+				),
+			),
+		),
+	)
+),
+```
+RealURL first checks for the current page id. If it exists, it uses that configuration and `_DEFAULT` is ignored. If no configuration exist for the current page, `_DEFAULT` is used. Aliases can be used too. See description of [fixedPostVars](#fixedpostvars) for more information about aliases.
+
+## Request Variable Definition
+
+Request variable definitions are used for [preVars](#prevars), [fixedPostVars](#fixedpostvars) and [postVarSets](#postvarsets). Each definition is an array with one mandatory entry that defines the name of the variable and zero or more transformation entries. Each transformation entry is processed according to priority:
+* [valueMap](#valuemap)
+* [noMatch](#nomatch)
+* [userFunc](#userfunc)
+* [lookUpTable](#lookuptable)
+* [valueDefault](#valuedefault)
+
+If no transformations are set or triggered, the value is used as is. Note that for "as is" there is no any kind of conversion except for the usual `rawurlencode`. If one transofmration triggered, other transformations are skipped.
+
+### GETvar
+type: string  
+This is a mandatory option. It defines the name of a request variable that will be mappend to a URL segment. Example:
+
+```php
+array(
+	'GETvar' => 'tx_news_pi1[news]'
+)
+```
+
+### valueMap
+
+`valueMap` maps segment value to the raw value. For example:
+
+```php
+	array(
+		'GETvar' => 'L',
+		'valueMap' => array(
+			'de' => 0,
+			'fr' => 1,
+			'it' => 2,
+		),
+	),
+```
+
+In this example, `$_GET['L']` will be transformed to either `de`, or `fr`, or `it` during the decoding depending on the value of `$_GET['L']`. During the decoding, the segment will be converted back to the request variable.
+
+### noMatch
+
+If `valueMap` did not trigger, `noMatch` will attempt to trigger. `noMatch` transformation has two possible states:
+
+**bypass**
+
+This state will just stop resolution of variable. This is useful if you want to have the segment only in certain cases. For example:
+
+```php
+	array(
+		'GETvar' => 'L',
+		'valueMap' => array(
+			'fr' => 1,
+			'it' => 2,
+		),
+		'noMatch' => 'bypass',
+	),
+```
+
+This will create URLs with `/fr/` and `/it/` when `$_GET['L']` is `1` or `2` but will not crate anything for `0`. This is useful for having shorter URLs for the default language, for example.
+
+**null**
+
+This will set the segment to the empty value. This mode is rarely used.
+
+### userFunc
+
+userFunc allows to transform the variable though the custom PHP code.
+
+The function receives an array with the following parameters:  
+* `decodeAlias` – `false` for encoding and `true` for decoding
+* `pObj` – a reference to the `UrlDecoder` class
+* `value` – current variable value
+* pathParts – a reference to the array with segments. The function must remove processed segments for decoding and append them for encoding.
+* setup - a configuration for the current variable.
+
+The returned value **must** be either numeric or string.
+
+### lookUpTable
+
+`lookUpTable` allows to convert an id value to a readable string. Typically `uid` value is converted to a record of the title.
+
+The following options can be set:
+* `table` sets the name of the table to use for transoformation
+* `id_field` is the name of the field to use. For standard TYPO3 tables this will be the `uid` field
+* `alias_field` is a field to use to create a string. You can also use MySQL function here like `CONCAT('title', '-', uid)`
+* `addWhereClause` is an additional WHERE clause that must start with `' AND'`. For example: `' AND deteled=0 AND hidden=0'`.
+* `maxLength` is the maximum possible length of the alias
+* `useUniqueCache` should be set to `true`. If set to `false`, there can be problems during decoding
+* `languageField` is an options field that defines what field in th table contains language id of the record. Typically it is `sys_language_uid`. Same as `[ctrl][languageField]` in `$TCA`
+* `transOrigPointerField` is the same as `[ctrl][transOrigPointerField]` in `$TCA` for the table
+* `languageExceptionUids` defines languages where translation will not be used (you may want to use language title for asian languages, for example)
+* `useUniqueCache_conf['strtolower']` should be set to `true` generally and converts the alias to the lower case
+* `useUniqueCache_conf['spaceCharacter']` defines a replacement for the space charater in the alias
+* `enable404forInvalidAlias` will produce a 404 page in case if the alias cannot be resolved
+
+Example:
+```php
+array(
+	'GETvar' => 'tx_news_pi1[news]',
+	'lookUpTable' => array(
+		'table' => 'tx_news_domain_model_news',
+		'id_field' => 'uid',
+		'alias_field' => 'title',
+		'useUniqueCache' => true,
+		'useUniqueCache_conf' => array(
+			'strtolower' => true,
+			'spaceCharacter' => '-',
+		),
+	),
+),
+```
+
+### valueDefault
+
+If none of previous transformations triggered, allows to set a default value. Note that the value is a URL segment value. RealURL will try to look in the `valueMap` for this value when decoding. If the value is not found, it will set it as is.
+
