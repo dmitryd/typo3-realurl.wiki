@@ -9,6 +9,7 @@ For the _DOMAINS configuration, see a separate document.
 * [init section](#init-section)
   * [appendMissingSlash](#appendmissingslash)
   * [emptyUrlReturnValue](#emptyurlreturnvalue)
+  * [postVarSet_failureMode](#postvarset_failuremode)
   * [reapplyAbsRefPrefix](#reapplyabsrefprefix)
 * [fileName section](#filename-section)
   * [acceptHTMLsuffix](#accepthtmlsuffix)
@@ -67,6 +68,20 @@ The keyword can be optionally followed by the HTTP status code to use for redire
 type: string  
 default: empty  
 If you set this value to a string, that will be the URL returned if the URL is otherwise empty (usually empty URL means home page).
+
+### postVarSet_failureMode
+type: string  
+default: empty  
+When the postVarSet is not found fo the URL segment, this option defines how to handle it. Possible solutions are defined by one of the keywords listed below.
+
+**redirect_goodUpperDir**  
+With this keyword RealURL will stop processing URL segments and will immediately redirect the request to a good processed part of the path.
+
+**ignore**  
+With this keyword RealURL will just stop processing URL segments. Potentially this mode is not good for SEO because it can create duplicate content issues.
+
+***empty value***  
+Empty value (default) will cause the 404 page with the message that looks like `Segment "test" was not a keyword for a postVarSet as expected on page with id=12345`. Usually this is the best solution because produces the expected result for the URL that does not exist.
 
 ### reapplyAbsRefPrefix
 type: boolean  
