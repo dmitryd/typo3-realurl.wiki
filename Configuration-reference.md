@@ -8,6 +8,7 @@ For the _DOMAINS configuration, see a separate document.
   * [disable](#disable)
 * [init section](#init-section)
   * [appendMissingSlash](#appendmissingslash)
+  * [emptySegmentValue](#emptysegmentvalue)
   * [emptyUrlReturnValue](#emptyurlreturnvalue)
   * [postVarSet_failureMode](#postvarset_failuremode)
   * [reapplyAbsRefPrefix](#reapplyabsrefprefix)
@@ -63,6 +64,13 @@ You can specify the option as the keyword "ifNotFile". If you use that string as
 **Keyword: "redirect"**  
 This keyword will force RealURL to redirect to the location with appended slash. This will ensure that pages do not appear doubled in the Google index (and therefore page rank does not suffer). Notice that it is not the same as redirect action described in the ->actionConfig later in this manual.
 The keyword can be optionally followed by the HTTP status code to use for redirect in the square brackets (for example, “redirect[301]”). The following codes are allowed: 301, 302, 303, 307. Redirect will be processed after “ifNotFile”.
+
+### emptySegmentValue
+type: string  
+default: empty  
+If the segment is empty when encoding, use this value. This may prevent empty segments from appearing in the URL (`path/to////page`). Note that generally empty segments is a sign of a bad configuration.
+
+When empty segments appear in the URL, decoding can be complicated and may fail unless the URL is in the cache.
 
 ### emptyUrlReturnValue
 type: string  
