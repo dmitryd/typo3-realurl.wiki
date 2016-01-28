@@ -6,7 +6,7 @@
 
 
 ## How do I set 'L' to the default language value without using it in the URL?
-You should use both RealURl and TypoScript for that. RealURL configuration will look like:
+You should use both RealURL and TypoScript for that. RealURL configuration will look like:
 
 ```php
 array(
