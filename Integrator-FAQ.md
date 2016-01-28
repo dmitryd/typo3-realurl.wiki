@@ -3,6 +3,7 @@
 * [My URLs still look like /index.php?id=12345. What's the problem?](#my-urls-still-look-like-indexphpid12345-whats-the-problem)
 * [My URLs look like /46/. What's the problem?](#my-urls-look-like-46-whats-the-problem)
 * [RealURL does not work!](#realurl-does-not-work)
+* [I found a bug...](#i-found-a-bug)
 
 
 ## How do I set 'L' to the default language value without using it in the URL?
@@ -69,3 +70,9 @@ This does not happen with RealURL 2.x anymore. Upgrade from version 1.x to 2.x.
 ## RealURL does not work!
 
 It does. Please, check you configuration and ask questions in TYPO3 mailing lists.
+
+## I found a bug...
+
+I can add very little to [this classic writing](http://catb.org/~esr/faqs/smart-questions.html#idp42167136)...
+
+The first thing you do is you ask in the TYPO3 mailing lists. If nobody else has this problem, than you have to double check that you do everything correctly (configuration, root page flags, database up to date, etc). Only than you write it in [the bug tracker](https://github.com/dmitryd/typo3-realurl/issues) and put as many details as you can.
