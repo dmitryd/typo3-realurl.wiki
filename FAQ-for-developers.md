@@ -19,7 +19,9 @@ From the cache requirements it is clear that using a single cache key it is not 
 
 ### I still want to use my own cache implementation. How can I do that?
 
-You can implement an interface named \DmitryDulepov\Realurl\Cache\CacheInterface in your own class and configure cache in the RealURL configuration.
+You can implement an interface named \DmitryDulepov\Realurl\Cache\CacheInterface in your own class and configure cache in the RealURL configuration. Note that you will loose Backend modules. You'll have to make your own cache management in the Backend.
+
+I know that changing interfaces is bad. I will try hard not to change them unless it is not possible to fix a bug without changing the interface. If inetrfaces change, I will announce it.
 
 ## Miscellaneous
 
