@@ -17,7 +17,7 @@ This is currently not implemented but it will be.
 
 ### Redirects
 
-They are not coming back. [Read why](http://www.dmitry-dulepov.com/2009/03/redirects-typo3-and-realurl-vs.html).
+They are not coming back. [Read why](http://www.dmitry-dulepov.com/2009/03/redirects-typo3-and-realurl-vs.html). I plan to make a separate extension for this feature, which will do it in an earlier stage of TYPO3 initialization or, may be, even on the .htaccess level (for Apache).
 
 ### _DOMAINS.ifDifferentToCurrent
 
