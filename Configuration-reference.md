@@ -1,7 +1,5 @@
 This page serves as a reference-only. If you do not know how to configure RealURL, visit a "Manual configuration" page to see how to configure the extension.
 
-For the _DOMAINS configuration, see a separate document.
-
 **Table of contents**
 * [cache section](#cache-section)
   * [banUrlsRegExp](#banurlsregexp)
@@ -28,6 +26,7 @@ For the _DOMAINS configuration, see a separate document.
   * [userFunc](#userfunc)
   * [lookUpTable](#lookuptable)
   * [valueDefault](#valuedefault)
+ * [_DOMAINS](#_domains)
 
 ## cache section
 
@@ -408,3 +407,7 @@ array(
 
 If none of previous transformations triggered, allows to set a default value. Note that the value is a URL segment value. RealURL will try to look in the `valueMap` for this value when decoding. If the value is not found, it will set it as is.
 
+# _DOMAINS
+```_DOMAINS``` configuration allows you to set domain name for the links according to a value of the ```$_GET``` parameter. Most often it happens for languages. See [this blog post](http://www.dmitry-dulepov.com/2009/02/realurl-separate-language-domains-in.html) for the description of the feature.
+
+**Note:** ```ifDifferentToCurrent``` is currently not supported in ReaURL 2.x.
