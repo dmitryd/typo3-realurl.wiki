@@ -26,7 +26,7 @@ This page serves as a reference-only. If you do not know how to configure RealUR
   * [userFunc](#userfunc)
   * [lookUpTable](#lookuptable)
   * [valueDefault](#valuedefault)
- * [_DOMAINS](#_domains)
+* [_DOMAINS](#_domains)
 
 ## cache section
 
