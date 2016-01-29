@@ -8,6 +8,7 @@ This wiki serves as the only official documentation for RealURL 2.x. Note that d
 1. [Troubleshooting](https://github.com/dmitryd/typo3-realurl/wiki/Troubleshooting)
 1. [Integrator FAQ](https://github.com/dmitryd/typo3-realurl/wiki/Integrator-FAQ)
 1. [Developer FAQ](https://github.com/dmitryd/typo3-realurl/wiki/FAQ-for-developers)
+1. [Differences between RealURL 1.x and 2.x](https://github.com/dmitryd/typo3-realurl/wiki/Differences-between-RealURL-1.x-and-2.x)
 1. [Contributing](https://github.com/dmitryd/typo3-realurl/wiki/Contributing)
 1. History
 
