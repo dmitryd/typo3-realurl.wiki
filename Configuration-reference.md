@@ -136,6 +136,8 @@ This configuration will convert 'type' GET parameter to either `print.html` or `
 
 This section defines parameters that help RealURL to determine correct root page of the site.
 
+**Note:** version 1.x of RealURL required a ``userFunc`` parameter in this section. RealURL 2.x does not use this parameter any more and it has no effect. Also ```languageGetVar``` is not used and its value is always assumed to be standard TYPO3 ```L```.
+
 ### rootpage_id
 type: integer  
 default: empty  
