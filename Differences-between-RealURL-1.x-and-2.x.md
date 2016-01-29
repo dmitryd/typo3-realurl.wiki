@@ -11,6 +11,10 @@ This page describes differences between RealURL 1.x and 2.x
 
 The following features are missing from RealURL 2.x comparing to RealURl 2.x:
 
+### "Override the whole page path" feature
+
+This is currently not implemented but it will be.
+
 ### Redirects
 
 They are not coming back. [Read why](http://www.dmitry-dulepov.com/2009/03/redirects-typo3-and-realurl-vs.html).
