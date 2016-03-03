@@ -27,7 +27,17 @@ TYPO3 plugins can be either cached or uncached. For cached, when you supply `GET
 
 Unfortunately Extbase developers decided to make cHash on by default. Thus most Extbase-based plugins incorrectly use cHash even for non-cached plugins. If you are an extension developer, check how you use `action` viewhelper for forms. It is likely that you did not disable cHash there and your non-cached plugin gets a cHash. That's your error, which you should fix. Same for any other links for your plugin. You should always check whether you need cHash or not and disable cHash generation if not.
 
-Another thing you must do as a developer, is to tell TYPO3 about parameters that should not be taken into account when calculating cHash. RealURL uses this information when it has to recalculate cHash. For example, if your plugin is always non-cached, you may produce a URL like `/index.php?id=123&tx_myrandomnews[topic]=456`, which translates to `/fun/random-news/jokes` (assuming `456` maps to `jokes`).
+Another thing you must do as a developer, is to tell TYPO3 about parameters that should not be taken into account when calculating cHash. RealURL uses this information when it has to recalculate cHash. For example, if your plugin is always non-cached, you may produce a URL like `/index.php?id=123&tx_myrandomnews[topic]=456`, which translates to `/fun/random-news/jokes` (assuming `456` maps to `jokes`). Now if somebody clears general caches in TYPO3, URL cache will be cleared. Suppose somebody comes to `/fun/random-news/jokes`. RealURL checks the cache, finds nothing and starts re-creating the original URL. It successfully makes `/index.php?id=123&tx_myrandomnews[topic]=456` and sees the parameter in the URL. Since the URL was re-build and there is a parameter, the question is: should there be a cHash or not? If the developer did not tell TYPO3 that cHash os not needed, RealURL will create a cHash.
+
+Now, how do you tell TYPO3 that cHash is not needed for certain parameters? It is easy in the `ext_localconf.php` of your extension:
+
+```
+$GLOBALS['TYPO3CONF_VARS']['FE']['cHashExcludedParameters'] .= ',tx_myrandomnews[topic]';
+```
+
+Mind the comma!
+
+That's it for correct handling of cHash in your extensions.
 
 ***
 
