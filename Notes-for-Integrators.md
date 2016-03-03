@@ -1,4 +1,8 @@
-## FAQ
+# Tips
+
+* [Configuring languages](#configuring-languages)
+
+# FAQ
 
 * [How do I set 'L' to the default language value without using it in the URL?](#how-do-i-set-l-to-the-default-language-value-without-using-it-in-the-url)
 * [My record titles are not unique. How do I use them in aliases?](#my-record-titles-are-not-unique-how-do-i-use-them-in-aliases)
@@ -7,6 +11,96 @@
 * [RealURL does not work!](#realurl-does-not-work)
 * [I found a bug...](#i-found-a-bug)
 
+***
+
+# Tips
+
+### Configuring languages
+
+There are two ways people use languages with RealURL. Assuming that main language is German and secondary is French, here are two possible scenarios.
+
+First scenario is when default language is omitted from URL. Example URLs will look like:
+* German: /ernaehrung/rezepte/rezeptsuche/
+* French: /fr/alimentation/recettes/recherche-de-recettes/
+
+Second case id when default segment also present:
+* German: /de/ernaehrung/rezepte/rezeptsuche/
+* French: /fr/alimentation/recettes/recherche-de-recettes/
+
+Selection is up to the integrator and its customer. RealURL allows both.
+
+For the first case you configure RealURL as follows.
+
+#### RealURL configuration
+
+```
+'preVars' => array(
+  0 => array(
+    'GETvar' => 'L',
+    'valueMap' => array(
+      'fr' => 1,
+    ),
+    'noMatch' => 'bypass',
+  ),
+),
+```
+
+#### TypoScript
+
+````
+config {
+  sys_language_uid = 0
+  language = de
+}
+
+[globalVar = GP:L = 1]
+config {
+  sys_language_uid = 1
+  language = fr
+}
+[global]
+
+````
+
+For the second case configuration is different:
+
+#### RealURL configuration
+
+```
+'preVars' => array(
+  0 => array(
+    'GETvar' => 'L',
+      'valueMap' => array(
+        'de' => 0,
+        'fr' => 1,
+    ),
+  ),
+),
+```
+
+#### TypoScript
+
+````
+config {
+  sys_language_uid = 0
+  language = de
+  defaultGetVars {
+    L = 0
+  }
+}
+
+[globalVar = GP:L = 1]
+config {
+  sys_language_uid = 1
+  language = fr
+}
+[global]
+
+````
+
+***
+
+# FAQ
 
 ## How do I set 'L' to the default language value without using it in the URL?
 You should use both RealURL and TypoScript for that. RealURL configuration will look like:
