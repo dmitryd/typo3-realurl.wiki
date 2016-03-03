@@ -15,7 +15,7 @@ This wiki serves as the only official documentation for RealURL 2.x. Note that d
 
 ***
 
-**If you like the extension**, please, consider [donating via PayPal](http://www.dmitry-dulepov.com/p/support-typo3-extension-development.html) to `dmitry.dulepov@gmail.com`. This helps to support my work on this extension, fix bugs, improve performance, add new features, etc.
+**If you like the extension**, please, consider [donating via PayPal](http://www.dmitry-dulepov.com/p/support-typo3-extension-development.html). This helps to support my work on this extension, fix bugs, improve performance, add new features, etc.
 
 Companies can also do bank transfers to a EU and get an invoice from a EU-based company. Please, contact for more information.
 
