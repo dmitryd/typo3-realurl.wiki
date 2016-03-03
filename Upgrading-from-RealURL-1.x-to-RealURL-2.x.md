@@ -1,6 +1,6 @@
 # Upgrading from RealURL 1.x to RealURL 2.x
 
-RealURL 2.x is mostly compatible with RealURL 1.x by configuration. There are certain missing features (see configuration reference for details).
+RealURL 2.x is compatible with RealURL 1.x by configuration.
 
 If you are upgrading from RealURL 1.x to 2.x, you may need to manually convert some database tables to the new format. Unfortunately, primary keys had to change and TYPO3 does not handle that well. You can try doing it in the Install tool or just execute the following SQL script:
 
