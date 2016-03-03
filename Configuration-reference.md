@@ -411,5 +411,3 @@ If none of previous transformations triggered, allows to set a default value. No
 
 # _DOMAINS
 ```_DOMAINS``` configuration allows you to set domain name for the links according to a value of the ```$_GET``` parameter. Most often it happens for languages. See [this blog post](http://www.dmitry-dulepov.com/2009/02/realurl-separate-language-domains-in.html) for the description of the feature.
-
-**Note:** ```ifDifferentToCurrent``` is currently not supported in ReaURL 2.x.
