@@ -1,6 +1,6 @@
 # Tips
 
-* Working with cHash correctly in your extension
+* [Working with cHash correctly in your extension](#working-with-chash-correctly-in-your-extension)
 * Banning certain URLs from RealURL cache
 
 # FAQ
