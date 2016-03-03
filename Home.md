@@ -13,4 +13,6 @@ This wiki serves as the only official documentation for RealURL 2.x. Note that d
 1. [Contributing](https://github.com/dmitryd/typo3-realurl/wiki/Contributing)
 1. History
 
+**If you like the extension**, please, consider donating via PayPal to `dmitry.dulepov@gmail.com`. This helps to support the extensions. Companies can also do bank transfers to a EU and get an invoice from a EU-based company. Please, contact for more information.
+
 EXT:realurl 2.x and documentation is © 2015 Dmitry Dulepov. It is licensed under GPL v3.
