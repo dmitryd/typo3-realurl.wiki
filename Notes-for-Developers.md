@@ -1,3 +1,9 @@
+# Tips
+
+* Working with cHash correctly in your extension
+* Banning certain URLs from RealURL cache
+
+# FAQ
 * [Cache](#cache)
   * [Why don't you use caching framework?](#why-dont-you-use-caching-framework)
   * [I still want to use my own cache implementation. How can I do that?](#i-still-want-to-use-my-own-cache-implementation-how-can-i-do-that)
@@ -5,6 +11,27 @@
   * [What happened to Forge?](#what-happened-to-forge)
   * [I reported a bug at Forge. Will you look at it?](#i-reported-a-bug-at-forge-will-you-look-at-it)
   * [I do not like your answers. They are rude.](#i-do-not-like-your-answers-they-are-rude)
+
+
+***
+
+# Tips
+
+## Working with cHash correctly in your extension
+
+If you do not know what cHash is, [read this first](https://typo3.org/documentation/article/the-mysteries-of-chash-1/). This is a long reading and code is obsolete there but you will not find a better explanation anywhere. Each extension developer **must** know what a cHash is!
+
+TYPO3 plugins can be either cached or uncached. For cached, when you supply `GET` parameters to the plugin, you need to make sure that there is a cHash in the URL. For non-cached, you do not supply cHash. This is important distinction because:
+* If you do not supply cHash for cached plugin, your output will be a first cached version of the plugin output regardless of the plugin parameters
+* If you supply cHash for non-cached plugin, you will pollute TYPO3 cache with many identical entries and make the site slower. You may also make RealURL slower because under certain conditions it re-creates cHash.
+
+Unfortunately Extbase developers decided to make cHash on by default. Thus most Extbase-based plugins incorrectly use cHash even for non-cached plugins. If you are an extension developer, check how you use `action` viewhelper for forms. It is likely that you did not disable cHash there and your non-cached plugin gets a cHash. That's your error, which you should fix. Same for any other links for your plugin. You should always check whether you need cHash or not and disable cHash generation if not.
+
+Another thing you must do as a developer, is to tell TYPO3 about parameters that should not be taken into account when calculating cHash. RealURL uses this information when it has to recalculate cHash. For example, if your plugin is always non-cached, you may produce a URL like `/index.php?id=123&tx_myrandomnews[topic]=456`, which translates to `/fun/random-news/jokes` (assuming `456` maps to `jokes`).
+
+***
+
+# FAQ
 
 ## Cache
 
