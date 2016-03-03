@@ -15,9 +15,7 @@ This wiki serves as the only official documentation for RealURL 2.x. Note that d
 
 ***
 
-**If you like the extension**, please, consider donating via PayPal to `dmitry.dulepov@gmail.com`. This helps to support my work on this extension, fix bugs, improve performance, add new features, etc.
-
-<div><form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top"><input type="hidden" name="cmd" value="_s-xclick"><input type="hidden" name="hosted_button_id" value="36C6SKAQEMF8L"><input type="image" src="https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif" border="0" name="submit" alt="PayPal - The safer, easier way to pay online!"><img alt="" border="0" src="https://www.paypalobjects.com/en_US/i/scr/pixel.gif" width="1" height="1"></form></div>
+**If you like the extension**, please, consider [donating via PayPal](http://www.dmitry-dulepov.com/p/support-typo3-extension-development.html) to `dmitry.dulepov@gmail.com`. This helps to support my work on this extension, fix bugs, improve performance, add new features, etc.
 
 Companies can also do bank transfers to a EU and get an invoice from a EU-based company. Please, contact for more information.
 
