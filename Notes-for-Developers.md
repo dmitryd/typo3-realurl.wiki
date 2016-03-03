@@ -1,7 +1,7 @@
 # Tips
 
 * [Working with cHash correctly in your extension](#working-with-chash-correctly-in-your-extension)
-* Banning certain URLs from RealURL cache
+* [Banning certain URLs from RealURL cache](#banning-certain-urls-from-realurl-cache)
 
 # FAQ
 * [Cache](#cache)
@@ -38,6 +38,32 @@ $GLOBALS['TYPO3CONF_VARS']['FE']['cHashExcludedParameters'] .= ',tx_myrandomnews
 Mind the comma!
 
 That's it for correct handling of cHash in your extensions.
+
+## Banning certain URLs from RealURL cache
+
+Some extension need to implement banning of their URLs from RealURL cache. These are extensions, whose URLs meet one or more of the following criteria:
+* Their parameters contain random strings. Typical examples are search extensions (indexed search, solr). Note that RealURL knows about indexed search and solr already.
+* Extension with never ending URLs. A typical example is a calendar-like extension with a week view. Its URLs can look like `/index.php?id=123&tx_mycal[week]=52&tx_mycal[year]=2016`. When Google indexes the site, it may go very far and this will create a lot of URLs that are practically usesless in the RealURL cache but will slow down lookup of useful URLs.
+
+Note that you do not have to be paranoid here. RealURL cache is a good thing and you should never ever switch it off or ban URls from it unless for reasons given above.
+
+How do you ban a URL from the cache?
+
+In your RealURL configuration you add an an entry like this:
+
+```
+$GLOBALS['TYPO3_CONF_VARS']['EXTCONF']['realurl'] = array (
+  '_DEFAULT' => array(
+    'cache' => array(
+      banUrlsRegExp' => '/tx_solr|tx_indexedsearch|(?:^|\?|&)q=|tx_mycal\[/',
+    ),
+  ...
+);
+```
+
+Default value for `banUrlsRegExp` is `/tx_solr|tx_indexedsearch|(?:^|\?|&)q=/` and you should keep it there.
+
+Make sure that your regular expression is correct ([validate them](https://regex101.com/#pcre)). If it is not, you will have warnings for each page request and no URLs will be banned.
 
 ***
 
