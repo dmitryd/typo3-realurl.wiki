@@ -23,7 +23,7 @@ First scenario is when default language is omitted from URL. Example URLs will l
 * German: /ernaehrung/rezepte/rezeptsuche/
 * French: /fr/alimentation/recettes/recherche-de-recettes/
 
-Second case id when default segment also present:
+Second case is when default segment also present:
 * German: /de/ernaehrung/rezepte/rezeptsuche/
 * French: /fr/alimentation/recettes/recherche-de-recettes/
 
