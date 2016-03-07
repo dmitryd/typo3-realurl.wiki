@@ -1,6 +1,9 @@
 # Tips
 
 * [Configuring languages](#configuring-languages)
+* [Limitations](#limitations)
+ * [Page titles](#page-titles)
+ * [Page types](#page-types)
 
 # FAQ
 
@@ -97,6 +100,41 @@ config {
 [global]
 
 ````
+
+## Limitations
+
+### Page titles
+
+RealURL cannot correctly decode URL if there are two pages on the same level because it is an ambiguity. Example:
+
+```
+Home
+|- News <-- standard page
+|-- Single <-- standard page
+|- News <-- folder
+|-- Corporate <-- standard page
+```
+
+Here `/news/corporate/` may not be available unless its entry exists in the cache. Decoding for `news/corporate` will fail.
+
+When excluding pages from URL, similar rules apply:
+
+```
+Home
+|- Company <-- standard page but excluded
+|-- News <-- standard page
+|--- Single <-- standard page
+|- News <-- folder
+|-- Corporate <-- standard page
+```
+
+Here `news/single` may not be decoded unless it exists in the cache. For realurl `news/` is a folder in this page tree! Only of the `News` page is absent on the level, where the excluded page exists, will realurl search under excluded pages.
+
+### Page types
+
+RealURL does not decode subpages of the following page types:
+* Separator. Separator pages are just visual separators in the menu. They should not have subpages. Use folders instead. This is a breaking change since realurl 1.x. It is made to enforce proper page tree structure.
+* Recycler. Pages in the recycler are not visible on the site.
 
 ***
 
