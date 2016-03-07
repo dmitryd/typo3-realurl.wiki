@@ -18,3 +18,7 @@ DROP TABLE tx_realurl_errorlog;
 You should execute this script **right before** you upgrade RealURL from 1.x to 2.x! Than you should check for required database upgrade in the Install tool or in the extension properties.
 
 To improve performance you are strongly recommended to create a page with a complete sitemap and navigate to it when logged out from the Backend or using a different browser. This will fill in the RealURL cache.
+
+## About page types
+
+Unlike version 1.x, realurl 2.x does not decode subpages under pages with `separator` page type. Please, switch page type to `folder`.
