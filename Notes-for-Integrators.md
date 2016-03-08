@@ -1,5 +1,6 @@
 # Tips
 
+* [Configuring root pages for RealURL](#configuring-root-pages-for-realurl)
 * [Configuring languages](#configuring-languages)
 * [Limitations](#limitations)
  * [Page titles](#page-titles)
@@ -18,7 +19,14 @@
 
 # Tips
 
-### Configuring languages
+## Configuring root pages for RealURL
+
+Realurl URL needs to know where the root page of the site is. It is possible to let realurl know this in three different ways:
+* By setting "Use as Root Page" in the page properties. This is enough if you have just one domain the installation.
+* By setting domain records on root pages. Not that there should be all possible domains. For example, if you add `example.com` and forget `another.example.com`, than `another.example.com` will not be known to realurl. Make sure that you configure domain records correctly: there should be only domain name in the `Domain:` field of the domain record: `www.example.com` is right, `http://www.example.com/cms/` is wrong!
+* By specifying `rootpage_id` in the `pagePath` section of the configuration. Please, see [Configuration reference](https://github.com/dmitryd/typo3-realurl/wiki/Configuration-reference#rootpage_id) for more information.
+
+## Configuring languages
 
 There are two ways people use languages with RealURL. Assuming that main language is German and secondary is French, here are two possible scenarios.
 
@@ -130,7 +138,7 @@ Home
 
 Here `news/single` may not be decoded unless it exists in the cache. For realurl `news/` is a folder in this page tree! Only of the `News` page is absent on the level, where the excluded page exists, will realurl search under excluded pages.
 
-### Page types
+## Page types
 
 RealURL does not decode subpages of the following page types:
 * Separator. Separator pages are just visual separators in the menu. They should not have subpages. Use folders instead. This is a breaking change since realurl 1.x. It is made to enforce proper page tree structure.
