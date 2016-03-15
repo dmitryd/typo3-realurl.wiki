@@ -9,7 +9,7 @@ This page describes differences between RealURL 1.x and 2.x
 
 ## Missing features
 
-The following features are missing from RealURL 2.x comparing to RealURL 2.x:
+The following features are missing from RealURL 2.x comparing to RealURL 1.x:
 
 ### "Override the whole page path" feature
 
