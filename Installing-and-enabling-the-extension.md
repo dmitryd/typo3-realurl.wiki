@@ -19,7 +19,7 @@ To install the extension you can either download it from TER (the latest officia
 
 After the installation RealURL will prompt you to set some options and update the database. It is safe (and recommended!) to leave all options to their default values. The database **must** be updated for correct work of RealURL.
 
-If you install via **composer**, use `dmitryd/typo3-realurl` instead of `typo3-ter/realurl`. The former is for version 2.x, the later is for version 1.x.
+If you install via **composer**, use `dmitryd/typo3-realurl` instead of `typo3-ter/realurl`. The former is for version 2.x, the latter is for version 1.x.
 
 ## Updating to newer versions
 
