@@ -11,7 +11,9 @@ To report a bug, make sure that you are using the latest RealURL version. Usuall
 
 To create a new bug report, navigate to the [GitHub issue tracker](https://github.com/dmitryd/typo3-realurl/issues) and search for the issue. If the issue is not found, than you can create a new one.
 
-Please, make sure that you are really reporting an issue. Good read: [Don't rush to claim that you have found a bug](http://catb.org/~esr/faqs/smart-questions.html#idp54032560). Issue tracker is not the place to ask questions! All questions should be addressed to the TYPO3 mailing lists. Questions in the bug tracker will be closed immediately without answers.
+Please, make sure that you are really reporting an issue. Good read: [Don't rush to claim that you have found a bug](http://catb.org/~esr/faqs/smart-questions.html#idp54032560).
+
+**Issue tracker is not the place to ask questions! All questions should be addressed to the TYPO3 mailing lists. Questions in the bug tracker will be closed immediately without answers.**
 
 ## Pull requests
 
