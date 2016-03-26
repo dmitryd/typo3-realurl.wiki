@@ -193,6 +193,7 @@ Example:
 				'useUniqueCache_conf' => array(
 					'strtolower' => 1,
 					'spaceCharacter' => '-',
+				),
 			),
 		),
 	),
