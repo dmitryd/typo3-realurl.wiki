@@ -32,7 +32,10 @@ Another thing you must do as a developer, is to tell TYPO3 about parameters that
 Now, how do you tell TYPO3 that cHash is not needed for certain parameters? It is easy in the `ext_localconf.php` of your extension:
 
 ```
+// TYPO3 6.x
 $GLOBALS['TYPO3CONF_VARS']['FE']['cHashExcludedParameters'] .= ',tx_myrandomnews[topic]';
+// TYPO3 7.x
+$GLOBALS['TYPO3CONF_VARS']['FE']['cacheHash']['cHashExcludedParameters'] .= ',tx_myrandomnews[topic]';
 ```
 
 Mind the comma!
