@@ -1,4 +1,5 @@
 * [Requirements](#requirements)
+* [Limitations](#limitations)
 * [Installing the extension](#installing-the-extension)
 * [Updating to newer versions](#updating-to-newer-versions)
 * [Enabling the extension](#enabling-the-extension)
@@ -11,8 +12,15 @@ There are certain constraints and requirements that must be followed to ensure t
 1. Each root page of the site **must** have a "Use as Root page" option checked. This option is located on the Behavior tab of page properties.
 1. There **must be no pages with the same name** on one level for the same parent page. In particular this means you cannot have "News" page and "News" sysfolder under the same parent page. Having pages with the same name under one parent page this will not resolve URLs correctly. "Name" here means page title, alias, navigation title or RealURL path segment field.
 1. If you have multiple root pages with multiple domains, domain records for all domains **must** be placed to proper root pages. "All" means that you must have really all domains, which you use to access the site (including "www" and non-"www" versions if necessary).
+
+## Limitations
+
+TYPO3 has no native support for speaking URLs. RealURL is a hack that makes speaking URLs possible. Therefore RealURL has certain limitations:
+
 1. You may not use shortcut of type "Random subpage" with RealURL. If you do, RealURL behaviour is undefined.
 1. RealURL does not support workspaces and it will not support them in future. It is too much trouble to support them.
+1. You may not have two pages with the same title under the same parent page. For example, `News` page and `News` folder under the same page (like a Home page) are not allowed.
+1. If you use `Exclude from speaking URL` checkbox, previous rule for same page title applies as well but in that case it works like there is no excluded page.
 
 ## Installing the extension
 
