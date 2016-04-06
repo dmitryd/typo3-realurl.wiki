@@ -39,6 +39,8 @@ This option defines a regular expressions for URLs that should not be cached. Ty
 
 Note that there is no check for validity of the expression. If the expression is invalid, the cache will behave unpredictably.
 
+**Do not** ban normal parameters (like page browser numbers, etc). If you do, realurl will not cache URLs with those parameters and it will take much longer to resolve these URLs in Frontend.
+
 ### disable
 type: boolean  
 default: `false`  
