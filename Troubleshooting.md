@@ -6,7 +6,7 @@
 Typically this happen when rewrite rules in `.htaccess` do not work. This may happen due to several reasons:
 * Your web server is not Apache. For example, Nginx does not support `.htaccess`. You have to make rewrites for Nginx yourself.
 * You forgot to rename `_.htaccess` to `.htaccess` after installing TYPO3
-* You have `AllowOverride` set to `None` for your site directory. Change it to `All`.
+* You have [`AllowOverride`](https://httpd.apache.org/docs/current/mod/core.html#allowoverride) set to `None` for your site directory. Change it to `All`.
 
 ## Segments with aliases produce 404 errors
 
