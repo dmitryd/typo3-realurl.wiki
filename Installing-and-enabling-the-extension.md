@@ -21,6 +21,7 @@ TYPO3 has no native support for speaking URLs. RealURL is a hack that makes spea
 1. There **must be no pages with the same name** on one level for the same parent page. In particular this means you cannot have "News" page and "News" sysfolder under the same parent page. Having pages with the same name under one parent page this will not resolve URLs correctly. "Name" here means page title, alias, navigation title or RealURL path segment field.
 1. If you use `Exclude from speaking URL` checkbox, previous rule for same page title applies as well but in that case it works like there is no excluded page.
 1. Backend modules are available only in TYPO3 7.6 or newer. In general, you do not need them at all because all what they do is cache and alias manipulation. You should let RealURL handle that automatically.
+1. You should not use numbers in the `Alias` field of page properties. Doing so will confuse RealURL. See #145.
 
 ## Installing the extension
 
