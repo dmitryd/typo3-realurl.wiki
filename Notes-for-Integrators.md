@@ -1,7 +1,7 @@
 # Tips
 
 * [Configuring root pages for RealURL](#configuring-root-pages-for-realurl)
-* [Home page, root page and shortcuts](#)
+* [Home page, root page and shortcuts](#home-page-root-page-and-shortcuts)
 * [Configuring languages](#configuring-languages)
 * [Limitations](#limitations)
  * [Page titles](#page-titles)
@@ -30,6 +30,7 @@ Realurl URL needs to know where the root page of the site is. It is possible to 
 ## Home page, root page and shortcuts
 
 Many people use a shortcut page named something like `Home` on the first level of the site to make home page appear in menu. There are two ways to make it:
+
 1. Make root page a shortcut to a page named `Home` inside the root page. In this case the content of the site home page is not on the root page but on the page named `Home` on level 1.
 1. Put content of the home page to the root page and create `Home` page on level 1 as a shortcut to the root page.
 
