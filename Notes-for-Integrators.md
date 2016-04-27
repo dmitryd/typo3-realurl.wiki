@@ -1,6 +1,7 @@
 # Tips
 
 * [Configuring root pages for RealURL](#configuring-root-pages-for-realurl)
+* [Home page, root page and shortcuts](#)
 * [Configuring languages](#configuring-languages)
 * [Limitations](#limitations)
  * [Page titles](#page-titles)
@@ -25,6 +26,18 @@ Realurl URL needs to know where the root page of the site is. It is possible to 
 * By setting "Use as Root Page" in the page properties. This is enough if you have just one domain the installation.
 * By setting domain records on root pages. Not that there should be all possible domains. For example, if you add `example.com` and forget `another.example.com`, than `another.example.com` will not be known to realurl. Make sure that you configure domain records correctly: there should be only domain name in the `Domain:` field of the domain record: `www.example.com` is right, `http://www.example.com/cms/` is wrong!
 * By specifying `rootpage_id` in the `pagePath` section of the configuration. Please, see [Configuration reference](https://github.com/dmitryd/typo3-realurl/wiki/Configuration-reference#rootpage_id) for more information.
+
+## Home page, root page and shortcuts
+
+Many people use a shortcut page named something like `Home` on the first level of the site to make home page appear in menu. There are two ways to make it:
+1. Make root page a shortcut to a page named `Home` inside the root page. In this case the content of the site home page is not on the root page but on the page named `Home` on level 1.
+1. Put content of the home page to the root page and create `Home` page on level 1 as a shortcut to the root page.
+
+RealURL will work correctly only if you use the second way. If you use the first way, your URLs will look like `/home/` for the home page (not `/` as you may expect) and subpages on the first level may look like `/home/subpage/`).
+
+To repeat, the proper way:
+* Put content of the home page to the root page
+* Make a subpage named `Home` as a shortcut to your root page.
 
 ## Configuring languages
 
