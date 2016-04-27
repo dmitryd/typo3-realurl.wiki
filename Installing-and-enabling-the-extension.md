@@ -22,6 +22,7 @@ TYPO3 has no native support for speaking URLs. RealURL is a hack that makes spea
 1. If you use `Exclude from speaking URL` checkbox, previous rule for same page title applies as well but in that case it works like there is no excluded page.
 1. Backend modules are available only in TYPO3 7.6 or newer. In general, you do not need them at all because all what they do is cache and alias manipulation. You should let RealURL handle that automatically.
 1. You should not use numbers in the `Alias` field of page properties. Doing so will confuse RealURL. See [issue #145](https://github.com/dmitryd/typo3-realurl/issues/145).
+1. If you use a shortcuts for the home page, see [here](https://github.com/dmitryd/typo3-realurl/wiki/Notes-for-Integrators#home-page-root-page-and-shortcuts) for limitations.
 
 ## Installing the extension
 
