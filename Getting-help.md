@@ -20,4 +20,4 @@ Companies can also get an invoice from a EU-based company. In this case payment 
 
 # TYPO3 is free. Why support is not free?
 
-Yes, TYPO3 is free and RealURL is free for you. However author's personal time is not free and not required to be free by the license.
+Yes, TYPO3 is free and RealURL is free for you. However TYPO3 license does not require support to be free.
