@@ -2,7 +2,7 @@
 
 You can ask questions for free in the following places:
 * [TYPO3 mailing lists](https://typo3.org/community-support/mailing-lists/) (use English list if you want the answer from the author of the extension)
-* [TYPO3 Slack group](https://forger.typo3.org/slack) (use #realurl channel)
+* [TYPO3 Slack group](https://forger.typo3.org/slack) (use [#realurl](https://typo3.slack.com/archives/realurl) channel)
 
 Author answers only advanced questions in these places. If you ask a question that is documented or the answer can be found by trying RealURL, than your only hope is community. Please, understand that the author has daily job and kids and he cannot help everytbody for free.
 
