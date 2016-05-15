@@ -11,7 +11,7 @@
 
 * [How do I set 'L' to the default language value without using it in the URL?](#how-do-i-set-l-to-the-default-language-value-without-using-it-in-the-url)
 * [My record titles are not unique. How do I use them in aliases?](#my-record-titles-are-not-unique-how-do-i-use-them-in-aliases)
-* [Excluding pages does not work](#)
+* [Excluding pages does not work](#excluding-pages-does-not-work)
 * [My URLs still look like /index.php?id=12345. What's the problem?](#my-urls-still-look-like-indexphpid12345-whats-the-problem)
 * [My URLs look like /46/. What's the problem?](#my-urls-look-like-46-whats-the-problem)
 * [RealURL does not work!](#realurl-does-not-work)
