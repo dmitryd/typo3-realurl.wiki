@@ -226,9 +226,9 @@ Example:
 |-- Test 1
 ```
 
-Path to news items in such cases usually look like `/news/detail/news-tem-title/` (assuming you use `fixedPostVars` for news parameter). Typically people want to get rid of the `detail` segment. However it is not possible.
+Path to news items in such cases usually look like `/news/detail/news-item-title/` (assuming you use `fixedPostVars` for news parameter). Typically people want to get rid of the `detail` segment. However it is not possible.
 
-Technical reason is quite simple. Given the path `/news/news-tem-title/`, what page is expected here? Is it a page with id=2 or a page with id=3? If you think that id=3, than what is the id for the `/news/` path? Is it 2 or 3? Since RealURL cannot distinguish between such cases, the current page path segment cannot be excluded from the URL.
+Technical reason is quite simple. Given the path `/news/news-item-title/`, what page is expected here? Is it a page with id=2 or a page with id=3? If you think that id=3, than what is the id for the `/news/` path? Is it 2 or 3? Since RealURL cannot distinguish between such cases, the current page path segment cannot be excluded from the URL. If you have troubles what is current, think of the last segment of the page path (the one before news item title in the example above).
 
 ## My URLs still look like /index.php?id=12345. What's the problem?
 
