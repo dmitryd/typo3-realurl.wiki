@@ -11,6 +11,7 @@
 
 * [How do I set 'L' to the default language value without using it in the URL?](#how-do-i-set-l-to-the-default-language-value-without-using-it-in-the-url)
 * [My record titles are not unique. How do I use them in aliases?](#my-record-titles-are-not-unique-how-do-i-use-them-in-aliases)
+* [Excluding pages does not work](#)
 * [My URLs still look like /index.php?id=12345. What's the problem?](#my-urls-still-look-like-indexphpid12345-whats-the-problem)
 * [My URLs look like /46/. What's the problem?](#my-urls-look-like-46-whats-the-problem)
 * [RealURL does not work!](#realurl-does-not-work)
@@ -212,6 +213,22 @@ array(
 	)
 )
 ```
+
+## Excluding pages does not work
+
+It does but there is one case where it seems like it does not. The rule: if the page is the current page, it will not be excluded from the path even if the corresponding checkbox is set in page properties.
+
+Example:
+```
+|- Home (id=1)
+|-- News (id=2)
+|--- Detail (id=3)
+|-- Test 1
+```
+
+Path to news items in such cases usually look like `/news/detail/news-tem-title/` (assuming you use `fixedPostVars` for news parameter). Typically people want to get rid of the `detail` segment. However it is not possible.
+
+Technical reason is quite simple. Given the path `/news/news-tem-title/`, what page is expected here? Is it a page with id=2 or a page with id=3? If you think that id=3, than what is the id for the `/news/` path? Is it 2 or 3? Since RealURL cannot distinguish between such cases, the current page path segment cannot be excluded from the URL.
 
 ## My URLs still look like /index.php?id=12345. What's the problem?
 
