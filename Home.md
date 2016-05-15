@@ -7,7 +7,7 @@ This wiki serves as the only official documentation for RealURL 2.x. Note that d
 1. Manual configuration
 1. [Configuration reference](https://github.com/dmitryd/typo3-realurl/wiki/Configuration-reference)
 1. [Troubleshooting](https://github.com/dmitryd/typo3-realurl/wiki/Troubleshooting)
-1. [Notes for Integrator](https://github.com/dmitryd/typo3-realurl/wiki/Notes-for-Integrators)
+1. [Notes for Integrators](https://github.com/dmitryd/typo3-realurl/wiki/Notes-for-Integrators)
 1. [Notes for Developers](https://github.com/dmitryd/typo3-realurl/wiki/Notes-for-Developers)
 1. [Differences between RealURL 1.x and 2.x](https://github.com/dmitryd/typo3-realurl/wiki/Differences-between-RealURL-1.x-and-2.x)
 1. [Upgrading from RealURL 1.x to RealURL 2.x](https://github.com/dmitryd/typo3-realurl/wiki/Upgrading-from-RealURL-1.x-to-RealURL-2.x)
