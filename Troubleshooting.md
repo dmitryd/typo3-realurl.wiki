@@ -1,4 +1,5 @@
 * [All URLs show "Page not found"](#all-urls-show-404-page-not-found)
+* [Excluding pages does not work](https://github.com/dmitryd/typo3-realurl/wiki/Notes-for-Integrators#excluding-pages-does-not-work) (external link)
 * [Segments with aliases produce 404 errors](#segments-with-aliases-produce-404-errors)
 
 ## All URLs show "Page not found"
