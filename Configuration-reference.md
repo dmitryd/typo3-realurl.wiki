@@ -173,6 +173,8 @@ Example:
 ),
 ```
 
+Read also: [Setting up languages](https://github.com/dmitryd/typo3-realurl/wiki/Notes-for-Integrators#configuring-languages)
+
 ## fixedPostVars
 
 Fixed postVars are defined for specific pages. Usually they are not defined for all pages of the site. 'Fixed' means that they **must** be set. Typical examples are detail ("single view") pages for extensions like news or addresses, where you always need to show only the detail view and do not want an extra prefix in the URL like for [postVarSets](#postvarsets).
