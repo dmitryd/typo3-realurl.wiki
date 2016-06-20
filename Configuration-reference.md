@@ -15,7 +15,7 @@ This page serves as a reference-only. If you do not know how to configure RealUR
   * [defaultToHTMLsuffixOnPrev](#defaulttohtmlsuffixonprev)
   * [fileName/index/keyValues](#filenameindexkeyvalues)
 * [pagePath](#pagepath)
-  * [languageExceptionUids](#languageExceptionUids)
+  * [languageExceptionUids](#languageexceptionuids)
   * [rootpage_id](#rootpage_id)
 * [preVars](#prevars)
 * [fixedPostVars](#fixedpostvars)
@@ -394,7 +394,7 @@ The following options can be set:
 * `useUniqueCache` should be set to `true`. If set to `false`, there can be problems during decoding
 * `languageField` is an options field that defines what field in th table contains language id of the record. Typically it is `sys_language_uid`. Same as `[ctrl][languageField]` in `$TCA`
 * `transOrigPointerField` is the same as `[ctrl][transOrigPointerField]` in `$TCA` for the table
-* `languageExceptionUids` defines languages where translation will not be used (you may want to use language title for asian languages, for example). See also (`languageExceptionUids` for page path)[#languageExceptionUids].
+* `languageExceptionUids` defines languages where translation will not be used (you may want to use language title for asian languages, for example). See also (`languageExceptionUids` for page path)[#languageexceptionuids].
 * `useUniqueCache_conf['strtolower']` should be set to `true` generally and converts the alias to the lower case
 * `useUniqueCache_conf['spaceCharacter']` defines a replacement for the space charater in the alias
 * `enable404forInvalidAlias` will produce a 404 page in case if the alias cannot be resolved
