@@ -15,6 +15,7 @@ This page serves as a reference-only. If you do not know how to configure RealUR
   * [defaultToHTMLsuffixOnPrev](#defaulttohtmlsuffixonprev)
   * [fileName/index/keyValues](#filenameindexkeyvalues)
 * [pagePath](#pagepath)
+  * [languageExceptionUids](#languageExceptionUids)
   * [rootpage_id](#rootpage_id)
 * [preVars](#prevars)
 * [fixedPostVars](#fixedpostvars)
@@ -139,6 +140,12 @@ This configuration will convert 'type' GET parameter to either `print.html` or `
 This section defines parameters that help RealURL to determine correct root page of the site.
 
 **Note:** version 1.x of RealURL required a ``userFunc`` parameter in this section. RealURL 2.x does not use this parameter any more and it has no effect. Also ```languageGetVar``` is not used and its value is always assumed to be standard TYPO3 ```L```.
+
+### languageExceptionUids
+
+(RealURL &ge; 2.1.0)
+
+This entry contains a comma-separate list of system languages (entries in the `sys_language` table) that will not be used for page path translation. This is useful for CJK languages. Instead the default language will be used.
 
 ### rootpage_id
 type: integer  
@@ -387,7 +394,7 @@ The following options can be set:
 * `useUniqueCache` should be set to `true`. If set to `false`, there can be problems during decoding
 * `languageField` is an options field that defines what field in th table contains language id of the record. Typically it is `sys_language_uid`. Same as `[ctrl][languageField]` in `$TCA`
 * `transOrigPointerField` is the same as `[ctrl][transOrigPointerField]` in `$TCA` for the table
-* `languageExceptionUids` defines languages where translation will not be used (you may want to use language title for asian languages, for example)
+* `languageExceptionUids` defines languages where translation will not be used (you may want to use language title for asian languages, for example). See also (`languageExceptionUids` for page path)[#languageExceptionUids].
 * `useUniqueCache_conf['strtolower']` should be set to `true` generally and converts the alias to the lower case
 * `useUniqueCache_conf['spaceCharacter']` defines a replacement for the space charater in the alias
 * `enable404forInvalidAlias` will produce a 404 page in case if the alias cannot be resolved
