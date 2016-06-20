@@ -1,7 +1,7 @@
 # Tips
 
 * [Configuring root pages for RealURL](#configuring-root-pages-for-realurl)
-* [Cache clean up](#)
+* [Cache clean up](#cache-clean-up)
 * [Home page, root page and shortcuts](#home-page-root-page-and-shortcuts)
 * [Configuring languages](#configuring-languages)
 * [Limitations](#limitations)
@@ -131,7 +131,7 @@ config {
 
 RealURL manages caches efficiently and does not need manual clean up. However you can keep RealURL healthy by adding two scheduler tasks that will remove expired entries. Task name is "Table garbage collection (scheduler)". Two tasks has to be added (one per available table). Here is how it should look like in the scheduler:
 
--- img here --
+![](https://github.com/dmitryd/typo3-realurl/wiki/images/realurl-cache-cleanup.png)
 
 ## Limitations
 
