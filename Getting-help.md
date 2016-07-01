@@ -6,4 +6,4 @@ You can ask questions in the following places:
 
 You may not ask questions by posting your question to the issue tracker. Questions will be closed without answers with a link to this article.
 
-Author of the extension does not provide any help besides bug fixing of bugs in the issue tracker. It is not possible to sponsor bug fixes or development. Please, do not send emails to the author with requests for help or questions because they will be ignored.
+Author of the extension does not provide any help besides bug fixing of bugs in the issue tracker. It is not possible to sponsor bug fixes or development. Please, do not send emails to the author with requests for help or questions because they will not be answered.
