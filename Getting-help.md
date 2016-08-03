@@ -4,4 +4,4 @@ If you do not know how to do something, or you have a problem that you cannot so
 
 You should not ask questions in the issue tracker or by email: they will not be answered.
 
-The author of the extension does not provide any free support except bug fixing or new feature implementation. No exceptions. Your best chance is community.
+The author of the extension does not provide any support except bug fixing or new feature implementation. No exceptions. Your best chance is community.
