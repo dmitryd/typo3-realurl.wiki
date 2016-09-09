@@ -69,9 +69,9 @@ This keyword will force RealURL to redirect to the location with appended slash.
 The keyword can be optionally followed by the HTTP status code to use for redirect in the square brackets (for example, “redirect[301]”). The following codes are allowed: 301, 302, 303, 307. Redirect will be processed after “ifNotFile”.
 
 ### calculateChashIfMissing
-type: boolean 
-default: `false` 
-since: 2.1.0 
+type: boolean    
+default: `false`    
+since: 2.1.0    
 see also: [cache/disable](#disable) 
 Allows RealURL to calculate cHash if it is potentially required but missing. For example, if URL cache is disabled but decoded URL contains parameters, those parameters may require cHash. If this option is set to `false`, re-calculation will not happen.
 
