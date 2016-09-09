@@ -6,6 +6,7 @@ This page serves as a reference-only. If you do not know how to configure RealUR
   * [disable](#disable)
 * [init section](#init-section)
   * [appendMissingSlash](#appendmissingslash)
+  * [calculateChashIfMissing](#calculatechashifmissing)
   * [emptySegmentValue](#emptysegmentvalue)
   * [emptyUrlReturnValue](#emptyurlreturnvalue)
   * [postVarSet_failureMode](#postvarset_failuremode)
@@ -45,7 +46,7 @@ Note that there is no check for validity of the expression. If the expression is
 ### disable
 type: boolean  
 default: `false`  
-Disabled RealURL cache. This should never be set to `true` in production because of performance reasons.
+Disables RealURL cache. This should never be set to `true` in production because of performance reasons. Also if both this option and `calculateChashIfMissing` are set to `false`, it is likely that 404 errors will happen due to missing cHash on decoding.
 
 
 ## init section
@@ -66,6 +67,15 @@ You can specify the option as the keyword "ifNotFile". If you use that string as
 **Keyword: "redirect"**  
 This keyword will force RealURL to redirect to the location with appended slash. This will ensure that pages do not appear doubled in the Google index (and therefore page rank does not suffer). Notice that it is not the same as redirect action described in the ->actionConfig later in this manual.
 The keyword can be optionally followed by the HTTP status code to use for redirect in the square brackets (for example, “redirect[301]”). The following codes are allowed: 301, 302, 303, 307. Redirect will be processed after “ifNotFile”.
+
+### calculateChashIfMissing
+type: boolean
+default: `false`
+since: 2.1.0
+see also: [cache/disable](#disable)
+Allows RealURL to calculate cHash if it is potentially required but missing. For example, if URL cache is disabled but decoded URL contains parameters, those parameters may require cHash. If this option is set to `false`, re-calculation will not happen.
+
+**Warning!** This option may cause overflow of the page cache (until TYPO3 learns to manage its caches under control). For more details see [here](https://typo3.org/teams/security/security-bulletins/typo3-extensions/typo3-ext-sa-2016-021/) and [here](https://github.com/dmitryd/typo3-realurl/issues/244#issuecomment-245844501). **Use at your own risk!** Generally, you need not this option if you have URL cache enabled and do not clear it manually. It should be primarily used for development only when you want to disable URL cache for some reason.
 
 ### emptySegmentValue
 type: string  
