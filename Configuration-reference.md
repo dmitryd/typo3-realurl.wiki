@@ -361,7 +361,7 @@ If `valueMap` did not trigger, `noMatch` will attempt to trigger. `noMatch` tran
 
 **bypass**
 
-This state will just stop resolution of variable. This is useful if you want to have the segment only in certain cases. For example:
+On encoding it will simply ignore non-matching parameter. This is useful if you want to have the segment only in for exact values. For example:
 
 ```php
 array(
@@ -376,9 +376,11 @@ array(
 
 This will create URLs with `/fr/` and `/it/` when `$_GET['L']` is `1` or `2` but will not create anything for `0`. This is useful for having shorter URLs for the default language, for example.
 
+In decoding it will return the current value for further processing.
+
 **null**
 
-This will set the segment to the empty value. This mode is rarely used.
+On encoding this will set the segment to the empty string for the non-matching value. For decoding it will just do nothing with encountered segment (the segment will be ignored). This mode is rarely used.
 
 ### userFunc
 
