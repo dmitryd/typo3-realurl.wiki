@@ -386,14 +386,24 @@ On encoding this will set the segment to the empty string for the non-matching v
 
 userFunc allows to transform the variable though the custom PHP code.
 
-The function receives an array with the following parameters:  
-* `decodeAlias` – `false` for encoding and `true` for decoding
+For decoding the function receives an array with the following parameters:  
+* `decodeAlias` – `true`
+* `isFakeValue` – `true` if there were no actual values left in the URL. The value will be empty string if this is `true`.
 * `pObj` – a reference to the calling class
 * `value` – current variable value
 * `pathParts` – a reference to the array with segments. The function must remove processed segments for decoding and append them for encoding.
 * `setup` - a configuration for the current variable.
 
 The returned value **must** be either numeric or string.
+
+For encoding the function receives an array with the following parameters:    
+* `pObj` – a reference to the calling class
+* `value` – the value
+* `decodeAlias` – `false`
+* `pathParts`' – a reference to the array with segments
+* `setup` – a configuration for the current variable.
+
+The returned value **must** be either numeric or a string.
 
 ### lookUpTable
 
