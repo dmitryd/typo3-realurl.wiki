@@ -419,8 +419,9 @@ The following options can be set:
 * `languageField` is an options field that defines what field in th table contains language id of the record. Typically it is `sys_language_uid`. Same as `[ctrl][languageField]` in `$TCA`
 * `transOrigPointerField` is the same as `[ctrl][transOrigPointerField]` in `$TCA` for the table
 * `languageExceptionUids` defines languages where translation will not be used (you may want to use language title for asian languages, for example). See also (`languageExceptionUids` for page path)[#languageexceptionuids].
-* `useUniqueCache_conf['strtolower']` should be set to `true` generally and converts the alias to the lower case
-* `useUniqueCache_conf['spaceCharacter']` defines a replacement for the space charater in the alias
+* `useUniqueCache_conf['strtolower']` passed to `encodeTitle_userProc`. If `encodeTitle_userProc` is not used, alias will be always lowercase.
+* `useUniqueCache_conf['spaceCharacter']` currently only passed to `encodeTitle_userProc` and has no other effect.
+* `useUniqueCache_conf['encodeTitle_userProc']` is currently undocumented.
 * `enable404forInvalidAlias` will produce a 404 page in case if the alias cannot be resolved
 
 Example:
