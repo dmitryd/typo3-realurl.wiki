@@ -35,7 +35,7 @@ Now, how do you tell TYPO3 that cHash is not needed for certain parameters? It i
 // TYPO3 6.x
 $GLOBALS['TYPO3_CONF_VARS']['FE']['cHashExcludedParameters'] .= ',tx_myrandomnews[topic]';
 // TYPO3 7.x
-$GLOBALS['TYPO3_CONF_VARS']['FE']['cacheHash']['cHashExcludedParameters'] .= ',tx_myrandomnews[topic]';
+$GLOBALS['TYPO3_CONF_VARS']['FE']['cacheHash']['excludedParameters'][] = 'tx_myrandomnews[topic]';
 ```
 
 Mind the comma!
