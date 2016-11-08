@@ -1,7 +1,7 @@
-If you do not know how to do something, or you have a problem that you cannot solve, you can ask questions in the following places and get help from the TYPO3 community:
+If you do not know how to do something, or you have a problem that you cannot solve, you can ask questions in the following places and get **free** help from the TYPO3 community:
 * [TYPO3 mailing lists](https://typo3.org/community-support/mailing-lists/)
 * [TYPO3 Slack group](https://forger.typo3.org/slack) (there is a dedicated [#realurl](https://typo3.slack.com/archives/realurl) channel)
 
-You should not ask questions in the issue tracker or by email: they will not be answered.
+You may not ask questions in the bug tracker. Such questions will be closed without response.
 
-The author of the extension does not provide any support except bug fixing or new feature implementation. No exceptions. Your best chance is community.
+The author of the extension does not provide **free** support to anybody. If you require paid support (subject to availability), you are welcome to contact. Minimum charge is 100€ by PayPal (no invoice) or EU bank transfer (with invoice, B2B customers only).
