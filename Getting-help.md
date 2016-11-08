@@ -6,6 +6,8 @@ If you do not know how to do something, or you have a problem that you cannot so
 
 You may not ask questions in the bug tracker. Such questions will be closed without response.
 
+You may not get free help by email from the author of the extension. No exceptions to anybody.
+
 ## Paid help
 
 The author of the extension does not provide **free** support to anybody. If you require paid support (subject to availability), you are welcome to contact. Minimum charge is 100€ by PayPal (no invoice) or EU bank transfer (with invoice, B2B customers only).
