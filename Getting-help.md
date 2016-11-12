@@ -10,4 +10,4 @@ You may not get free help by email from the author of the extension. No exceptio
 
 ## Paid help
 
-If you require paid support (subject to availability), you are welcome to [contact](mailto:dmitry.dulepov@gmail.com). Minimum charge is 100€ by PayPal (no invoice) or EU bank transfer (with invoice, B2B customers only).
+If you require paid support (subject to availability), you are welcome to [contact](mailto:dmitry.dulepov@gmail.com). Hourly rate and minimum charge is 45€ by PayPal (no invoice) or EU bank transfer (with invoice, B2B customers only, Euro only).
