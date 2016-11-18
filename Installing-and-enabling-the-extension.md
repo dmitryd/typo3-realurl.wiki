@@ -23,6 +23,7 @@ TYPO3 has no native support for speaking URLs. RealURL is a hack that makes spea
 1. Backend modules are available only in TYPO3 7.6 or newer. In general, you do not need them at all because all what they do is cache and alias manipulation. You should let RealURL handle that automatically.
 1. You should not use numbers in the `Alias` field of page properties. Doing so will confuse RealURL. See [issue #145](https://github.com/dmitryd/typo3-realurl/issues/145).
 1. If you use a shortcuts for the home page, see [here](https://github.com/dmitryd/typo3-realurl/wiki/Notes-for-Integrators#home-page-root-page-and-shortcuts) for limitations.
+1. Realurl uses URL parameters as is. It does not and will not change values of URL parameters that you pass to it. This means that it is completely your responsibility to configure your installation properly. The most overlooked configuration is [`config.linksVars`](https://docs.typo3.org/typo3cms/TyposcriptReference/Setup/Config/Index.html#linkvars) ([example](https://github.com/dmitryd/typo3-realurl/issues/333)). Make sure that you only allow a valid range of integers there.
 
 ## Installing the extension
 
