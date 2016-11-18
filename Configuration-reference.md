@@ -355,6 +355,8 @@ array(
 
 In this example, `$_GET['L']` will be transformed to either `de`, or `fr`, or `it` during the decoding depending on the value of `$_GET['L']`. During the decoding, the segment will be converted back to the request variable.
 
+If you use empty string on either side of the mapping, the behaviour is undefined.
+
 ### noMatch
 
 If `valueMap` did not trigger, `noMatch` will attempt to trigger. `noMatch` transformation has two possible states:
