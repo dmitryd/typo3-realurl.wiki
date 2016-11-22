@@ -125,6 +125,8 @@ config {
 
 ````
 
+**Note:** if you do not configure languages like described here, you will not get correct URLs with realurl. It is not a bug. It is just how it works.
+
 ## Cache clean up
 
 (RealURL &ge; 2.1.0)
