@@ -44,6 +44,8 @@ To repeat, the proper way:
 
 ## Configuring languages
 
+**Note:** you have to follow these instructions exactly. Doing otherwise most likely will cause you troubles.
+
 There are two ways people use languages with RealURL. Assuming that main language is German and secondary is French, here are two possible scenarios.
 
 First scenario is when default language is omitted from URL. Example URLs will look like:
