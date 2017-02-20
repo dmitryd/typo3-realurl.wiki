@@ -266,12 +266,12 @@ Often people report a "bug" that they see strange values in realurl data in the 
 
 This is not a bug in realurl. Actually it is not related to realurl at all. It is about how you configure your site.
 
-Realurl **only** converts urls that it receives from TYPO3. So if a "bad" URL appears in the realurl data, it means that TYPO3 asked realurl to encode such URL. This means that there is a piece of TypoScript, or a Fluid template, or a Fluid viewhelper, or PHP code that makes such URL.
+Realurl **only** converts urls that it receives from TYPO3. So if a "bad" URL appears in the realurl data, it means that TYPO3 asked realurl to encode such URL. This means that there is a piece of TypoScript, or a Fluid template, or a Fluid viewhelper, or PHP code that makes such "bad" URLs.
 
 It is essential to understand these two points, so here they are again:
 
 1. Realurl only encodes what it gets from TYPO3
-1. Realurl has no way to know whether the URL is correct or not. It always encodes it as is and passes back to TYPO3.
+1. Realurl has no way to know whether the URL is correct or not. It always encodes it as is and passes the encoded version back to TYPO3.
 
 Why can such "bad" URLs appear? Usually they come from improper configuration in the TYPO3 implementation. Usually:
 
