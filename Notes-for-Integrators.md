@@ -16,7 +16,7 @@
 * [My URLs still look like /index.php?id=12345. What's the problem?](#my-urls-still-look-like-indexphpid12345-whats-the-problem)
 * [My URLs look like /46/. What's the problem?](#my-urls-look-like-46-whats-the-problem)
 * [RealURL does not work!](#realurl-does-not-work)
-* [I see a lot of strange entries in the realurl module](#x)
+* [I see a lot of strange entries in the realurl module](#i-see-a-lot-of-strange-entries-in-the-realurl-module)
 * [I found a bug...](#i-found-a-bug)
 
 ***
@@ -264,15 +264,21 @@ It does. Please, check you configuration and ask questions in TYPO3 mailing list
 
 Often people report a "bug" that they see strange values in realurl data in the Backend. For example, they see URLs with and without `cHash` or see strange `L` values.
 
-This is not a bug in realurl!
+This is not a bug in realurl. Actually it is not related to realurl at all. It is about how you configure your site.
 
 Realurl **only** converts urls that it receives from TYPO3. So if a "bad" URL appears in the realurl data, it means that TYPO3 asked realurl to encode such URL. This means that there is a piece of TypoScript, or a Fluid template, or a Fluid viewhelper, or PHP code that makes such URL.
 
-It is essential to understand these two points:
+It is essential to understand these two points, so here they are again:
+
 1. Realurl only encodes what it gets from TYPO3
 1. Realurl has no way to know whether the URL is correct or not. It always encodes it as is and passes back to TYPO3.
 
-Why can such "bad" URLs appear? Usually they come from improper configuration in the TYPO3 implementation.
+Why can such "bad" URLs appear? Usually they come from improper configuration in the TYPO3 implementation. Usually:
+
+1. `config.linkVars` does not have [proper restrictions](https://docs.typo3.org/typo3cms/TyposcriptReference/Setup/Config/Index.html#linkvars) for the `L` parameter.
+1. The site uses `typolink.addQueryString` that bypasses `config.linkVars` completely and can add any query string parameters to your links. The best thing to do is to avoid `typolink.addQueryString` completely or at least add an option to exclude some values like `typolink.addQueryString.exclude = L,cHash`. But this does not guarantee excludion of any other arbitrary parameters. So this option should be avoided. Note that some Fluid viewhelpers use it, so issues may come from there too.
+
+These problems are not unique for realurl. Even if you completely disable realurl, you may still have pages with wrong links due to points above. What you have to do is to be really careful and watch what you use and how. Security is very important these days and it should not be treated lightly.
 
 ## I found a bug...
 
