@@ -276,7 +276,7 @@ It is essential to understand these two points, so here they are again:
 Why can such "bad" URLs appear? Usually they come from improper configuration in the TYPO3 implementation. Usually:
 
 1. `config.linkVars` does not have [proper restrictions](https://docs.typo3.org/typo3cms/TyposcriptReference/Setup/Config/Index.html#linkvars) for the `L` parameter.
-1. The site uses `typolink.addQueryString` that bypasses `config.linkVars` completely and can add any query string parameters to your links. The best thing to do is to avoid `typolink.addQueryString` completely or at least add an option to exclude some values like `typolink.addQueryString.exclude = L,cHash`. But this does not guarantee excludion of any other arbitrary parameters. So this option should be avoided. Note that some Fluid viewhelpers use it, so issues may come from there too.
+1. The site uses `typolink.addQueryString` that bypasses `config.linkVars` completely and can add any query string parameters to your links. The best thing to do is to avoid `typolink.addQueryString` completely or at least add an option to exclude some values like `typolink.addQueryString.exclude = L,cHash`. But this does not guarantee exclusion of any other arbitrary parameters. So this option should be avoided. Note that some Fluid viewhelpers use it, so issues may come from there too.
 
 These problems are not unique for realurl. Even if you completely disable realurl, you may still have pages with wrong links due to points above. What you have to do is to be really careful and watch what you use and how. Security is very important these days and it should not be treated lightly.
 
