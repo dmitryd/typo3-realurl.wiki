@@ -16,6 +16,7 @@
 * [My URLs still look like /index.php?id=12345. What's the problem?](#my-urls-still-look-like-indexphpid12345-whats-the-problem)
 * [My URLs look like /46/. What's the problem?](#my-urls-look-like-46-whats-the-problem)
 * [RealURL does not work!](#realurl-does-not-work)
+* [I see a lot of strange entries in the realurl module](#x)
 * [I found a bug...](#i-found-a-bug)
 
 ***
@@ -258,6 +259,20 @@ This does not happen with RealURL 2.x anymore. Upgrade from version 1.x to 2.x.
 ## RealURL does not work!
 
 It does. Please, check you configuration and ask questions in TYPO3 mailing lists.
+
+## I see a lot of strange entries in the realurl module
+
+Often people report a "bug" that they see strange values in realurl data in the Backend. For example, they see URLs with and without `cHash` or see strange `L` values.
+
+This is not a bug in realurl!
+
+Realurl **only** converts urls that it receives from TYPO3. So if a "bad" URL appears in the realurl data, it means that TYPO3 asked realurl to encode such URL. This means that there is a piece of TypoScript, or a Fluid template, or a Fluid viewhelper, or PHP code that makes such URL.
+
+It is essential to understand these two points:
+1. Realurl only encodes what it gets from TYPO3
+1. Realurl has no way to know whether the URL is correct or not. It always encodes it as is and passes back to TYPO3.
+
+Why can such "bad" URLs appear? Usually they come from improper configuration in the TYPO3 implementation.
 
 ## I found a bug...
 
