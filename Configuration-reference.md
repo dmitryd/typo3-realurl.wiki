@@ -3,7 +3,7 @@ This page serves as a reference-only. If you do not know how to configure RealUR
 **Table of contents**
 * [cache section](#cache-section)
   * [banUrlsRegExp](#banurlsregexp)
-  * [disable](#disable)
+  * [ignoredGetParametersRegExp](#ignoredgetparametersregexp)
 * [init section](#init-section)
   * [appendMissingSlash](#appendmissingslash)
   * [calculateChashIfMissing](#calculatechashifmissing)
@@ -43,10 +43,10 @@ Note that there is no check for validity of the expression. If the expression is
 
 **Do not** ban normal parameters (like page browser numbers, etc). If you do, realurl will not cache URLs with those parameters and it will take much longer to resolve these URLs in Frontend.
 
-### disable
-type: boolean  
-default: `false`  
-Disables RealURL cache. This should never be set to `true` in production because of performance reasons. Also if both this option and `calculateChashIfMissing` are set to `false`, it is likely that 404 errors will happen due to missing cHash on decoding.
+### ignoredGetParametersRegExp
+type: string  
+default: `/^(?:gclid|utm_[a-z]+|pk_campaign|pk_kwd|TSFE_ADMIN_PANEL.*)$/`  
+Lists parameters that will not appear in the RealURL cache. RealURL will remove them before encoding URLs and append back after encoding. To avoid issues with cHash, you also need to exclude them from cHash generation in the TYPO3 configuration using `FE|cHashExcludedParameters` option.
 
 
 ## init section
