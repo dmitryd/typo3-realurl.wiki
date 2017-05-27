@@ -415,7 +415,7 @@ The following options can be set:
 * `table` sets the name of the table to use for transoformation
 * `id_field` is the name of the field to use. For standard TYPO3 tables this will be the `uid` field
 * `alias_field` is a field to use to create a string. You can also use MySQL function here like `CONCAT('title', '-', uid)`
-* `addWhereClause` is an additional WHERE clause that must start with `' AND'`. For example: `' AND deteled=0 AND hidden=0'`.
+* `addWhereClause` is an additional WHERE clause that must start with `' AND'`. For example: `' AND deleted=0 AND hidden=0'`.
 * `maxLength` is the maximum possible length of the alias
 * `useUniqueCache` should be set to `true`. If set to `false`, there can be problems during decoding
 * `languageField` is an options field that defines what field in th table contains language id of the record. Typically it is `sys_language_uid`. Same as `[ctrl][languageField]` in `$TCA`
