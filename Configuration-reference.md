@@ -396,7 +396,7 @@ For decoding the function receives an array with the following parameters:
 * `pathParts` – a reference to the array with segments. The function must remove processed segments for decoding and append them for encoding.
 * `setup` - a configuration for the current variable.
 
-The returned value **must** be either numeric or string.
+The returned value **must** be either numeric or string otherwise it will be ignored.
 
 For encoding the function receives an array with the following parameters:    
 * `pObj` – a reference to the calling class
@@ -405,7 +405,7 @@ For encoding the function receives an array with the following parameters:
 * `pathParts`' – a reference to the array with segments
 * `setup` – a configuration for the current variable.
 
-The returned value **must** be either numeric or a string.
+The returned value **must** be either numeric or a string otherwise it will be ignored.
 
 ### lookUpTable
 
