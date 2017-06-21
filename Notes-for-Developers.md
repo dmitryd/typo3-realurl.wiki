@@ -10,7 +10,6 @@
 * [Miscellaneous](#miscellaneous)
   * [What happened to Forge?](#what-happened-to-forge)
   * [I reported a bug at Forge. Will you look at it?](#i-reported-a-bug-at-forge-will-you-look-at-it)
-  * [I do not like your answers. They are rude.](#i-do-not-like-your-answers-they-are-rude)
 
 
 ***
@@ -97,12 +96,4 @@ RealURL is now developed at GitHub because GitHub is faster and allows better co
 
 ### I reported a bug at Forge. Will you look at it?
 
-No. Forge issues were for RealURL 1.x. That version is no longer maintained or supported. Use version 2.x and [submit issues to GitHub project](https://github.com/dmitryd/typo3-realurl/issues).
-
-### I do not like your answers. They are rude.
-
-They are not rude :) This is called cultural differences. I simply like to be precise and exact. Therefore I lack those usual "how do you do?", etc. I am happy to communicate to you and discuss things with you as long as we both stay on the subject without switching to offtopic questions.
-
-Yes, I can say plain straight "no" instead of saying "I do not think it will be a good idea" but I always clearly explain my decisions and I want to be honest with you. This is not rude.
-
-Thanks for understanding!
+Forge issues were for RealURL 1.x. That version is no longer maintained or supported. Use version 2.x and [submit issues to GitHub project](https://github.com/dmitryd/typo3-realurl/issues).
