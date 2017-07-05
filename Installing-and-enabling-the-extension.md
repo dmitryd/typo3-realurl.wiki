@@ -56,8 +56,8 @@ To make sure that URLs work correctly, you also need the following option in Typ
 config.absRefPrefix = /
 ```
 
-If you link across various domains, you also need
+If you link across various domains, you also need this:
 
 ```
-config. typolinkEnableLinksAcrossDomains = 1
+config.typolinkEnableLinksAcrossDomains = 1
 ```
