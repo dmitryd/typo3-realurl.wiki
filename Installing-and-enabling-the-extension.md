@@ -49,3 +49,15 @@ By default the extension is disabled and will not encode URLs. It will still dec
 ```
 config.tx_realurl_enable = 1
 ```
+
+To make sure that URLs work correctly, you also need the following option in TypoScript:
+
+```
+config.absRefPrefix = /
+```
+
+If you link across various domains, you also need
+
+```
+config. typolinkEnableLinksAcrossDomains = 1
+```
