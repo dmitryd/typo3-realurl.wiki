@@ -16,7 +16,7 @@ There are certain constraints and requirements that must be followed to ensure t
 
 TYPO3 has no native support for speaking URLs. RealURL is a hack that makes speaking URLs possible. Therefore RealURL has certain limitations:
 
-1. Nested domains are not supported. This means you can have only one domain from any page up to the root of the page tree.
+1. Nested domains are not supported. This means you can have only one domain from any page up to the root of the page tree and only one page with "Use as root page" flag set in page properties.
 1. You may not use shortcut of type "Random subpage" with RealURL. If you do, RealURL behaviour is undefined.
 1. RealURL does not support workspaces and it will not support them in future. It is too much trouble to support them.
 1. There **must be no pages with the same name** on one level for the same parent page. In particular this means you cannot have "News" page and "News" sysfolder under the same parent page. Having pages with the same name under one parent page this will not resolve URLs correctly. "Name" here means page title, alias, navigation title or RealURL path segment field. This also applies to pages excluded from the URL. [Read more with examples here](https://github.com/dmitryd/typo3-realurl/wiki/Notes-for-Integrators#page-titles).
