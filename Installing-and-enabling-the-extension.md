@@ -8,7 +8,7 @@
 
 There are certain constraints and requirements that must be followed to ensure that RealURL works correctly. If any of them are not met, correct behavior cannot be guaranteed.
 
-1. There must be no "nested domains". This means that there can be only one domain record from the current page down to the root of the page tree. RealURL **does not** support nested domains!
+1. There must be no "nested domains". This means that there can be only one domain record from the current page down to the root of the page tree. Also there cannot be subpages with "Use as a root page" flag set inside a page with "Use as a root page" set. RealURL **does not** support nested domains! If you have nested domains, your URLs will look weird and there is no fix or workaround for that.
 1. Each root page of the site **must** have a "Use as Root page" option checked. This option is located on the Behavior tab of page properties.
 1. If you have multiple root pages with multiple domains, domain records for all domains **must** be placed to proper root pages. "All" means that you must have really all domains, which you use to access the site (including "www" and non-"www" versions if necessary).
 
