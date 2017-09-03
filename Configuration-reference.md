@@ -123,7 +123,7 @@ If set to boolean, defines whether RealURL will treat URLs ending to / or .html 
 ### defaultToHTMLsuffixOnPrev
 type: boolean/string
 default: false  
-Identical to [#acceptHTMLsuffix](acceptHTMLsuffix) for decoding (and overrides it) but also used for encoding of URLs. Same format as `acceptHTMLsuffix`.
+Identical to [acceptHTMLsuffix](#acceptHTMLsuffix) for decoding (and overrides it) but also used for encoding of URLs. Same format as `acceptHTMLsuffix`.
 
 ### fileName/index/keyValues
 type: array  
@@ -449,4 +449,5 @@ array(
 If none of previous transformations triggered, allows to set a default value. Note that the value is a URL segment value. RealURL will try to look in the `valueMap` for this value when decoding. If the value is not found, it will set it as is.
 
 # _DOMAINS
-```_DOMAINS``` configuration allows you to set domain name for the links according to a value of the ```$_GET``` parameter. Most often it happens for languages. See [this blog post](http://www.dmitry-dulepov.com/2009/02/realurl-separate-language-domains-in.html) for the description of the feature.
+
+This configuration entry is described on a [separate page](https://github.com/dmitryd/typo3-realurl/wiki/Language-Domains).
