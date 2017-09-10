@@ -6,7 +6,7 @@ Support questions in the bug tracker are not allowed and will be closed without 
 
 ## Direct help from the author of RealURL (paid)
 
-If you require help with your case directly from the author of RealURL, it is available for payment. Paid support is offered to EU or Swiss companies only (no private persons due to complicated EU laws on B2C taxes across countries). Hourly rate is 45€/hour with a minimum charge of 100€. Payment method is EU bank transfer. I will provide a reverse VAT invoice from a EU company based in Latvia.
+If you require help with your case directly from the author of RealURL, it is available for payment. Paid support is offered to EU or Swiss companies only (no private persons due to complicated EU laws on B2C taxes across countries). Hourly rate is 45€/hour with a minimum charge of 100€. Payment method is bank transfer. I accept euro only! I will provide a reverse VAT invoice from a EU company based in Latvia.
 
 Contact me at [dmitry.dulepov@gmail.com](mailto:dmitry.dulepov@gmail.com).
 
