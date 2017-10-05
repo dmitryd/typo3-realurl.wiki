@@ -2,7 +2,7 @@
 * [Limitations](#limitations)
 * [Installing the extension](#installing-the-extension)
 * [Updating to newer versions](#updating-to-newer-versions)
- * [Update to RealURL 2.3.0 from lower 2.x versions](#update-to-realurl-230-from-lower-2x-versions)
+  * [Update to RealURL 2.3.0 from lower 2.x versions](#update-to-realurl-230-from-lower-2x-versions)
 * [Enabling the extension](#enabling-the-extension)
 
 ## Requirements
