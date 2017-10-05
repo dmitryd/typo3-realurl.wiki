@@ -45,7 +45,7 @@ Cache clearing is **not** required and **not** recommended while installing a ne
 
 ### Update to RealURL 2.3.0 from lower 2.x versions
 
-RealURL 2.3.0 changes `tx_realurl_urldata` table structure. It is strongly recommended that you update that table manually **before** upgrading to RealURL 2.3.0 from earlier versions. Otherwise your site may be locked up or show wrong results until RealURL finishes update online. Here is what you need to execute in mysql console:
+RealURL 2.3.0 changes `tx_realurl_urldata` table structure. It is strongly recommended that you update that table manually **just before** upgrading to RealURL 2.3.0 from earlier versions ("just before" means "a moment before" here). Otherwise your site may be locked up or show wrong results until RealURL finishes update online. Here is what you need to execute in mysql console:
 
 ```sql
 ALTER TABLE tx_realurl_urldata DISABLE KEYS;
