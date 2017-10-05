@@ -42,6 +42,22 @@ Updating usually does not require database changes but it is recommended to chec
 
 Cache clearing is **not** required and **not** recommended while installing a new version unless specifically requested by the new version.
 
+### Update to RealURL 2.3.0 from lower 2.x versions
+
+RealURL 2.3.0 changes `tx_realurl_urldata` table structure. It is strongly recommended that you update that table manually **before** upgrading to RealURL 2.3.0 from earlier versions. Otherwise your site may be locked up or show wrong results until RealURL finishes update online. Here is what you need to execute in mysql console:
+
+```sql
+ALTER TABLE tx_realurl_urldata DISABLE KEYS;
+ALTER TABLE tx_realurl_urldata ADD COLUMN original_url_hash int(11) unsigned DEFAULT '0' NOT NULL;
+ALTER TABLE tx_realurl_urldata ADD COLUMN speaking_url_hash int(11) unsigned DEFAULT '0' NOT NULL;
+UPDATE tx_realurl_urldata SET original_url_hash=CRC32(original_url), speaking_url_hash=CRC32(speaking_url);
+ALTER TABLE tx_realurl_urldata DROP KEY pathq1;
+ALTER TABLE tx_realurl_urldata DROP KEY pathq2;
+ALTER TABLE tx_realurl_urldata ADD KEY pathq1 (rootpage_id,original_url_hash,expire);
+ALTER TABLE tx_realurl_urldata ADD KEY pathq2 (rootpage_id,speaking_url_hash,expire);
+ALTER TABLE tx_realurl_urldata ENABLE KEYS;
+```
+
 ## Enabling the extension
 
 By default the extension is disabled and will not encode URLs. It will still decode URLs but the encoding must be enabled with the following TypoScript setup option:
