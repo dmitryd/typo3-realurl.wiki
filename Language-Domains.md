@@ -51,6 +51,7 @@ $GLOBALS['TYPO3_CONF_VARS']['EXTCONF']['realurl'] = [
 			[
 				'GETvar' => 'L',
 				'value' => '2',
+				//'rootpage_id' => 33,
 				'urlPrepend' => 'https://mysite.it/',
 				'useConfiguration' => 'mysite.it',
 			],
@@ -63,6 +64,8 @@ $GLOBALS['TYPO3_CONF_VARS']['EXTCONF']['realurl'] = [
 Each block always contain listed four entries with `GETvar` always being `L`, `value` set to the language id (same in `config.sys_language_uid`). `useConfiguration` shows what RealURL configuration entry to use. `urlPrepend` tells what to prepend to the generated URLs.
 
 While you may try to use something other than `L` for separate domain configuration, this will fail. Only language is currently supported for the multidomain configuration.
+
+You can also use `rootpage_id` option for each block if you have multiple root pages in the installation.
 
 **Warning!** In the past there was an option named `ifDifferentToCurrent`. Do not use this option with RealURL 2 or newer because it will produce unexpected results when encoding URLs for the current domain.
 
