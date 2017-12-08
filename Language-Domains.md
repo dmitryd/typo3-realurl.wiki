@@ -79,19 +79,19 @@ $GLOBALS['TYPO3_CONF_VARS']['EXTCONF']['realurl'] = [
 			'mysite.ch' => [
 				'GETvars' => [
 					'L' => 0,
-				]
+				],
 				'useConfiguration' => 'mysite.ch',
 			],
 			'mysite.fr' => [
 				'GETvars' => [
 					'L' => 1,
-				]
+				],
 				'useConfiguration' => 'mysite.fr',
 			],
 			'mysite.it' => [
 				'GETvars' => [
 					'L' => 2,
-				]
+				],
 				'useConfiguration' => 'mysite.it',
 			],
 		],
