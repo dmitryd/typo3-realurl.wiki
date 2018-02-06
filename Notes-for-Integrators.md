@@ -168,8 +168,6 @@ Home
 
 Here `news/single` may not be decoded unless it exists in the cache. For realurl `news/` is a folder in this page tree! Only of the `News` page is absent on the level, where the excluded page exists, will realurl search under excluded pages.
 
-Starting from version 2.0.8, realurl will re-configure TYPO3 to prevent creation of pages with the same title in the same parent page. However it cannot detect or prevent collisions in case if some pages are excluded. If such pages already exists, it is an error for realurl and must be solved by the integrator.
-
 ## Page types
 
 RealURL does not decode subpages of the following page types:
