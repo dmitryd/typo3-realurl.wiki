@@ -14,4 +14,6 @@ Contact me at [dmitry.dulepov@gmail.com](mailto:dmitry.dulepov@gmail.com).
 
 ## Donation
 
-If you are a private person and feel that you just want to support me for the RealURL development, you can send me a donation via PayPal to dmitry.dulepov@gmail.com. For companies I can wrote the invoice like for a project work (EU/Switzerland only).
+If you are a private person and feel that you just want to support me for the RealURL development, you can send me a donation via PayPal to dmitry.dulepov@gmail.com. I cannot write invoices for PayPal.
+
+If you are a company, I can write the invoice for a bank transfer like for a project work (EU/Switzerland only).
