@@ -11,3 +11,7 @@ If you require help with your case directly from the author of RealURL, it is av
 Contact me at [dmitry.dulepov@gmail.com](mailto:dmitry.dulepov@gmail.com).
 
 **Please, allow 48h for responses because I am very busy at the moment!**
+
+## Donation
+
+If you are a private person and feel that you just want to support me for the RealURL development, you can send me a donation via PayPal to dmitry.dulepov@gmail.com. For companies I can wrote the invoice like for a project work (EU/Switzerland only).
