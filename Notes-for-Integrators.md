@@ -283,4 +283,4 @@ These problems are not unique for realurl. Even if you completely disable realur
 
 I can add very little to [this classic writing](http://catb.org/~esr/faqs/smart-questions.html#idp42167136)...
 
-The first thing you do is you ask in the TYPO3 mailing lists. If nobody else has this problem, than you have to double check that you do everything correctly (configuration, root page flags, database up to date, etc). Only than you write it in [the bug tracker](https://github.com/dmitryd/typo3-realurl/issues) and put as many details as you can.
+The first thing you do is you ask in the [TYPO3 Slack channel](https://github.com/dmitryd/typo3-realurl/wiki/Getting-help#community-help-free). If nobody else has this problem, than you have to double check that you do everything correctly (configuration, root page flags, database up to date, etc). Only than you write it in [the bug tracker](https://github.com/dmitryd/typo3-realurl/issues) and put as many details as you can.
