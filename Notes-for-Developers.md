@@ -18,7 +18,7 @@
 
 ## Working with cHash correctly in your extension
 
-If you do not know what cHash is, [read this first](https://typo3.org/documentation/article/the-mysteries-of-chash-1/). This is a long reading and code is obsolete there but you will not find a better explanation anywhere. Each extension developer **must** know what a cHash is!
+If you do not know what cHash is, [read this first](https://typo3.org/article/the-mysteries-of-chash-1/). This is a long reading and code is obsolete there but you will not find a better explanation anywhere. Each extension developer **must** know what a cHash is!
 
 TYPO3 plugins can be either cached or uncached. For cached, when you supply `GET` parameters to the plugin, you need to make sure that there is a cHash in the URL. For non-cached, you do not supply cHash. This is important distinction because:
 * If you do not supply cHash for cached plugin, your output will be a first cached version of the plugin output regardless of the plugin parameters
