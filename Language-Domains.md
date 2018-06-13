@@ -44,10 +44,10 @@ $GLOBALS['TYPO3_CONF_VARS']['EXTCONF']['realurl'] = [
 			],
 			[
 				'GETvar' => 'L',
-				'value' => '6',
+				'value' => '1',
 				'urlPrepend' => 'https://mysite.fr/',
 				'useConfiguration' => 'mysite.fr',
-			[,
+			],
 			[
 				'GETvar' => 'L',
 				'value' => '2',
