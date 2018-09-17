@@ -2,7 +2,7 @@
 * [Limitations](#limitations)
 * [Installing the extension](#installing-the-extension)
 * [Updating to newer versions](#updating-to-newer-versions)
-  * [Update to RealURL 2.3.0 from lower 2.x versions](#update-to-realurl-230-from-lower-2x-versions)
+  * [Update to RealURL 2.3.0 or newer from lower 2.x versions](#update-to-realurl-230-from-lower-2x-versions)
 * [Enabling the extension](#enabling-the-extension)
 
 ## Requirements
@@ -43,7 +43,7 @@ Updating usually does not require database changes but it is recommended to chec
 
 Cache clearing is **not** required and **not** recommended while installing a new version unless specifically requested by the new version.
 
-### Update to RealURL 2.3.0 from lower 2.x versions
+### Update to RealURL 2.3.0 or newer from lower 2.x versions
 
 RealURL 2.3.0 changes `tx_realurl_urldata` table structure. It is strongly recommended that you update that table manually **just before** upgrading to RealURL 2.3.0 from earlier versions ("just before" means "a moment before" here). Otherwise your site may be locked up or show wrong results until RealURL finishes update online. Here is what you need to execute in mysql console:
 
