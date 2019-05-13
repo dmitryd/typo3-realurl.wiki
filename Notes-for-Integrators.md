@@ -27,7 +27,7 @@
 
 Realurl URL needs to know where the root page of the site is. It is possible to let realurl know this in three different ways:
 * By setting "Use as Root Page" in the page properties. This is enough if you have just one domain the installation.
-* By setting domain records on root pages. Not that there should be all possible domains. For example, if you add `example.com` and forget `another.example.com`, than `another.example.com` will not be known to realurl. Make sure that you configure domain records correctly: there should be only domain name in the `Domain:` field of the domain record: `www.example.com` is right, `http://www.example.com/cms/` is wrong!
+* By setting domain records on root pages. Note that there should be all possible domains. For example, if you add `example.com` and forget `another.example.com`, than `another.example.com` will not be known to realurl. Make sure that you configure domain records correctly: there should be only domain name in the `Domain:` field of the domain record: `www.example.com` is right, `http://www.example.com/cms/` is wrong!
 * By specifying `rootpage_id` in the `pagePath` section of the configuration. Please, see [Configuration reference](https://github.com/dmitryd/typo3-realurl/wiki/Configuration-reference#rootpage_id) for more information.
 
 ## Home page, root page and shortcuts
