@@ -15,7 +15,7 @@ DROP TABLE tx_realurl_urlencodecache;
 DROP TABLE tx_realurl_errorlog;
 ```
 
-You should execute this script **right before** you upgrade RealURL from 1.x to 2.x! Than you should check for required database upgrade in the Install tool or in the extension properties.
+You should execute this script **right before** you upgrade RealURL from 1.x to 2.x! Then you should check for required database upgrade in the Install tool or in the extension properties.
 
 To improve performance you are strongly recommended to create a page with a complete sitemap and navigate to it when logged out from the Backend or using a different browser. This will fill in the RealURL cache.
 
