@@ -4,7 +4,7 @@ This wiki serves as the only official documentation for RealURL 2.x. Note that d
 1. [Installing and enabling the extension](https://github.com/dmitryd/typo3-realurl/wiki/Installing-and-enabling-the-extension)
 1. ℹ️ **[Getting help](https://github.com/dmitryd/typo3-realurl/wiki/Getting-help)**
 1. Automatic and default configurations
-1. Manual configuration
+1. [Manual configuration](https://github.com/dmitryd/typo3-realurl/wiki/Manual-configuration)
 1. [Configuration reference](https://github.com/dmitryd/typo3-realurl/wiki/Configuration-reference)
 1. [TSConfig](https://github.com/dmitryd/typo3-realurl/wiki/TSConfig)
 1. [Troubleshooting](https://github.com/dmitryd/typo3-realurl/wiki/Troubleshooting)
