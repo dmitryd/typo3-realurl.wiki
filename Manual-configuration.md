@@ -1,5 +1,3 @@
-# Manual configuration
-
 To create manual configuration, make sure that automatic configuration is off in the extension settings in the Extension Manager. Then create a new file named `typo3conf/realurl_conf.php` with the following content:
 
 ```php
