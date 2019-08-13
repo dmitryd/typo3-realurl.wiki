@@ -13,7 +13,7 @@ $GLOBALS['TYPO3_CONF_VARS']['EXTCONF']['realurl'] = array(
         'pagePath' => array(
             'rootpage_id' => 1,
         ),
-        'preVars' => array(),  // see below
+        'preVars' => array(),
         'fixedPostVars' => array()
         ),
         'postVarSets' => array(
