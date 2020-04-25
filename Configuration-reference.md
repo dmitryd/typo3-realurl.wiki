@@ -61,6 +61,8 @@ If set, the a trailing slash will be added internally to the path if it was not 
 Keywords are separated by comma. There must be no spaces between keywords. The order of keywords in this directive is not significant.
 Notice that this directive processed after the processing hook but before any other directive (even before redirects). Therefore all other directives will see URL with the appended slash if this directive is set. For redirects it means that redirect patterns must have slashes in the end (“/path/”, not just “/path”) to be recognized.
 
+The option works for decoding only!
+
 **Keyword: "ifNotFile"**  
 You can specify the option as the keyword "ifNotFile". If you use that string as value the slash gets prepended only if the last part of the path doesn't look like a filename (based on the existence of a dot "." character). Note that this option should be followed by a `redirect`, otherwise it will have only internal effect.
 
