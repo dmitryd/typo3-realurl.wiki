@@ -130,6 +130,7 @@ Identical to [acceptHTMLsuffix](#acceptHTMLsuffix) for decoding (and overrides i
 ### fileName/index/keyValues
 type: array  
 default: empty
+
 Allows to encode/decode request variables to a file name. For example:
 ```php
 'fileName' => array (
